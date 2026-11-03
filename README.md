@@ -4,6 +4,8 @@ A native HTTP testing workspace for macOS and Windows, built with Rust and [GPUI
 
 [Download](https://recon.vozen.io) · [Releases](https://github.com/Vozenio/recon/releases) · [Changelog](CHANGELOG.md)
 
+[![Recon](assets/recon-brand.png)](assets/recon-brand.mp4)
+
 ## Install on macOS
 
 Download the Apple Silicon ZIP, extract it and move **Recon.app** to Applications. Rust and Node.js are not required.
