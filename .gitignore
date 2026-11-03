@@ -1,0 +1,12 @@
+/target
+
+# Local agent configuration
+/.agents
+/.claude
+/skills-lock.json
+
+.DS_Store
+
+# Python bytecode
+__pycache__/
+*.pyc

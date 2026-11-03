@@ -1,0 +1,180 @@
+--- a/src/text_system/line_wrapper.rs
++++ b/src/text_system/line_wrapper.rs
+@@ -68,11 +68,11 @@
+             .flat_map(move |fragment| fragment.wrap_boundary_candidates())
+             .peekable();
+         iter::from_fn(move || {
+-            for candidate in candidates.by_ref() {
++            while let Some(candidate) = candidates.next() {
+                 let ix = index;
+                 index += candidate.len_utf8();
+-                let mut new_prev_c = prev_c;
+-                let item_width = match candidate {
++                let mut new_prev_c;
++                let mut item_width = match candidate {
+                     WrapBoundaryCandidate::Char { character: c } => {
+                         if c == '\n' {
+                             continue;
+@@ -112,10 +112,29 @@
+                             first_non_whitespace_ix = Some(ix);
+                         }
+ 
++                        new_prev_c = '\u{fffc}';
+                         element_width
+                     }
+                 };
+ 
++                // Measure a punctuation group before deciding where to wrap. Merely
++                // rejecting a preferred break is insufficient: the emergency character
++                // fallback would still strand a closing mark or opening bracket.
++                // Elements retain their original byte lengths and act as atomic objects,
++                // so this also covers punctuation adjacent to measured inline code.
++                while let Some(next) = candidates.peek()
++                    && Self::is_non_breaking_pair(new_prev_c, next.character())
++                {
++                    let next = candidates.next().unwrap();
++                    index += next.len_utf8();
++                    new_prev_c = next.character();
++                    item_width += match next {
++                        WrapBoundaryCandidate::Char { character } => self.width_for_char(character),
++                        WrapBoundaryCandidate::Element { width, .. } => width,
++                    };
++                }
++
++                prev_c = new_prev_c;
+                 width += item_width;
+                 if width > wrap_width && ix > last_wrap_ix {
+                     let wrap_at_candidate =
+@@ -178,8 +197,6 @@
+ 
+                     return Some(Boundary::new(last_wrap_ix, next_indent));
+                 }
+-
+-                prev_c = new_prev_c;
+             }
+ 
+             None
+@@ -395,7 +412,8 @@
+         let mut indent: Option<u32> = None;
+         let mut truncate_ix = 0usize;
+ 
+-        for (ix, c) in text.char_indices() {
++        let mut characters = text.char_indices().peekable();
++        while let Some((ix, c)) = characters.next() {
+             if c == '\n' {
+                 if line >= max_lines - 1 && !text[ix + 1..].trim().is_empty() {
+                     // Newline on the last allowed line with real content
+@@ -426,7 +444,17 @@
+                 continue;
+             }
+ 
+-            let char_width = self.width_for_char(c);
++            let mut char_width = self.width_for_char(c);
++            let mut last_c = c;
++            let mut end_ix = ix + c.len_utf8();
++            while let Some(&(_, next)) = characters.peek()
++                && Self::is_non_breaking_pair(last_c, next)
++            {
++                let (next_ix, next) = characters.next().unwrap();
++                char_width += self.width_for_char(next);
++                last_c = next;
++                end_ix = next_ix + next.len_utf8();
++            }
+ 
+             if Self::is_word_char(c) {
+                 if prev_c == ' ' && first_non_whitespace_ix.is_some() {
+@@ -471,7 +499,7 @@
+                 // On the last line: track the furthest point where the affix
+                 // still fits, and stop as soon as the line overflows.
+                 if width + affix_width <= wrap_width {
+-                    truncate_ix = ix + c.len_utf8();
++                    truncate_ix = end_ix;
+                 }
+ 
+                 if width > wrap_width {
+@@ -489,11 +517,43 @@
+                 }
+             }
+ 
+-            prev_c = c;
++            prev_c = last_c;
+         }
+ 
+         // Text fits within max_lines without truncation.
+         (text, Cow::Borrowed(runs))
++    }
++
++    /// Keep CJK punctuation groups intact, including across measured elements.
++    /// This tailors the existing word wrapper rather than changing ASCII code wrapping.
++    pub(crate) fn is_non_breaking_pair(previous: char, next: char) -> bool {
++        use unicode_linebreak::{BreakClass::*, break_property};
++
++        if previous.is_ascii() && next.is_ascii() || previous == '\n' || next == '\n' {
++            return false;
++        }
++
++        let previous_class = break_property(previous as u32);
++        let next_class = break_property(next as u32);
++        matches!(
++            previous_class,
++            OpenPunctuation | WordJoiner | ZeroWidthJoiner
++        ) || matches!(
++            next_class,
++            ClosePunctuation
++                | CloseParenthesis
++                | Exclamation
++                | InfixSeparator
++                | NonStarter
++                | Inseparable
++                | ConditionalJapaneseStarter
++                | CombiningMark
++                | WordJoiner
++                | ZeroWidthJoiner
++                | EmojiModifier
++        ) || matches!(previous, '‘' | '“')
++            || matches!(next, '’' | '”')
++            || previous == '—' && next == '—'
+     }
+ 
+     /// Any character in this list should be treated as a word character,
+@@ -712,6 +772,13 @@
+ }
+ 
+ impl WrapBoundaryCandidate {
++    fn character(&self) -> char {
++        match self {
++            Self::Char { character } => *character,
++            Self::Element { .. } => '\u{fffc}',
++        }
++    }
++
+     pub fn len_utf8(&self) -> usize {
+         match self {
+             WrapBoundaryCandidate::Char { character } => character.len_utf8(),
+--- a/src/text_system/line_layout.rs
++++ b/src/text_system/line_layout.rs
+@@ -245,6 +245,15 @@
+                 first_non_whitespace_ix = Some(boundary);
+             }
+ 
++            // Use the same atomic punctuation groups as the fragment wrapper, before
++            // the emergency glyph fallback can put punctuation at the start of a row.
++            let mut last_ch = ch;
++            while let Some(&(_, next_ch, _)) = glyphs.peek()
++                && LineWrapper::is_non_breaking_pair(last_ch, next_ch)
++            {
++                glyphs.next();
++                last_ch = next_ch;
++            }
+             let next_x = glyphs.peek().map_or(self.width, |(_, _, x)| *x);
+             let width = next_x - last_boundary_x;
+ 
+@@ -265,7 +274,7 @@
+                 }
+                 boundaries.push(last_boundary);
+             }
+-            prev_ch = ch;
++            prev_ch = last_ch;
+         }
+ 
+         boundaries

@@ -1,0 +1,13 @@
+# `block 0.1.6` declares `static _NSConcreteStackBlock` with an uninhabited type,
+# which a future Rust will reject. It is nine years unmaintained and reaches us
+# through six packages — metal, cocoa, core-video and the rest — so there is nothing
+# to upgrade to and nothing to switch off. The real fix is those packages moving to
+# `block2`, which is underway upstream and is not ours to do.
+#
+# Vendoring a patched copy was tried and reverted: it works, but it makes this
+# project the maintainer of a 2016 Objective-C binding, which is a worse trade than
+# the notice it removes. Silencing the report is honest about that — nothing is
+# fixed, we have simply stopped being told once a day about something we cannot act
+# on. `cargo report future-incompatibilities` still prints it on demand.
+[future-incompat-report]
+frequency = "never"

@@ -1,0 +1,94 @@
+[package]
+name = "recon"
+version = "0.2.8"
+edition = "2024"
+license = "Apache-2.0"
+
+[features]
+# Dev only: `RECON_SNAPSHOT=all cargo run --features snapshot` renders chosen screens to PNG
+# (the app reads back its own frame; no screen-recording permission) and quits.
+snapshot = ["gpui-kit/test-support"]
+
+[dependencies]
+futures = "0.3"
+serde = { version = "1", features = ["derive"] }
+serde_json = { version = "1", features = ["raw_value"] }
+semver = "1"
+zip = { version = "9", default-features = false, features = ["deflate-flate2"] }
+similar = "2"
+# Use the same parser already used by GPUI Kit to retain Markdown source ranges.
+markdown = "=1.0.0"
+shell-words = "1"
+html-escape = "0.2"
+toml = "0.8"
+hyper = { version = "1", features = ["server", "http1"] }
+hyper-util = { version = "0.1", features = ["tokio"] }
+http-body-util = "0.1"
+reqwest = { package = "zed-reqwest", version = "0.12.15-zed", default-features = false, features = ["http2", "rustls-tls-native-roots", "stream"] }
+tokio = { version = "1", features = ["rt-multi-thread", "net", "sync", "macros", "io-util", "time", "process"] }
+h2 = "0.4"
+bytes = "1"
+rustls-native-certs = "0.8"
+base64 = "0.22"
+percent-encoding = "2.3.2"
+regex = "1.13.1"
+getrandom = "0.2"
+tempfile = "3.27.0"
+jiff = "0.2.37"
+# Protocol handlers are implemented explicitly; the optional tool macros are unused.
+rmcp = { version = "3.4.0", default-features = false, features = ["server", "transport-streamable-http-server"] }
+tower-service = "0.3.3"
+gpui-kit = "=0.8.1"
+rust-i18n = "4.2"
+gpui-pre-http-client = "0.3"
+toml_edit = "0.22"
+rcgen = { version = "0.14.10", default-features = false, features = ["pem", "ring", "x509-parser"] }
+tokio-rustls = { version = "0.26.5", default-features = false, features = ["ring", "tls12", "logging"] }
+# `ring`, not the default `aws-lc-rs`: reqwest already brings ring into this tree,
+# and two crypto providers in one binary is both a second C toolchain at build time
+# and a "no process-level CryptoProvider" panic at run time.
+rustls = { version = "0.23.45", default-features = false, features = ["ring", "std", "tls12", "logging"] }
+rustls-pemfile = "2.2.0"
+ring = "0.17"
+x509-parser = "0.18.1"
+flate2 = "1.1.10"
+async-compression = { version = "0.4", features = ["futures-io", "gzip", "deflate", "zlib", "brotli"] }
+brotli = { version = "8", default-features = false, features = ["std"] }
+ruzstd = "0.9.0"
+
+[target.'cfg(target_os = "macos")'.dependencies]
+objc2-app-kit = { version = "=0.3.2", default-features = false, features = ["NSColor", "NSColorSpace", "objc2-core-foundation"] }
+# Liquid Glass: the window's NSView comes from GPUI's raw handle and the glass view is
+# looked up at run time, so no macOS 26 SDK is needed and older systems keep the blur.
+objc2 = "0.6"
+objc2-core-foundation = { version = "0.3", default-features = false, features = ["objc2"] }
+raw-window-handle = "0.6"
+
+[target.'cfg(windows)'.dependencies]
+windows-sys = { version = "0.61", features = ["Win32_Foundation", "Win32_Security", "Win32_Globalization", "Win32_System_JobObjects", "Win32_System_Threading"] }
+
+# gpui-pre only records `debug_selector` ids when debug assertions are on, and the native
+# snapshot harness finds elements by them, so dev builds keep assertions enabled.
+[profile.dev]
+debug-assertions = true
+
+# Release ships a self-contained macOS bundle, so favour a smaller, faster binary:
+# thin LTO and a single codegen unit let the optimizer see across crates. Debug info is
+# stripped, but function names stay so `crash.log` backtraces can be read.
+[profile.release]
+lto = "thin"
+codegen-units = 1
+strip = "debuginfo"
+
+# Local bundles: same code, parallel codegen and no LTO, so a rebuild takes a fraction of the time.
+# The shipped binary is built with the release profile (`RELEASE=1 ./icon/bundle.sh`).
+[profile.bundle]
+inherits = "release"
+lto = false
+codegen-units = 16
+incremental = true
+
+# Keep native CJK punctuation with its text across plain and measured inline fragments.
+[patch.crates-io]
+gpui-pre = { path = "vendor/gpui-pre" }
+gpui-base = { path = "vendor/gpui-base" }

@@ -1,0 +1,110 @@
+--- a/src/input/base/blink_cursor.rs
++++ b/src/input/base/blink_cursor.rs
+@@ -4,7 +4,7 @@
+ static INTERVAL: Duration = Duration::from_millis(500);
+ static PAUSE_DELAY: Duration = Duration::from_millis(300);
+ 
+-pub(super) const CURSOR_WIDTH: Pixels = px(1.);
++pub(super) const CURSOR_WIDTH: Pixels = px(2.);
+ 
+ /// To manage the Input cursor blinking.
+ ///
+--- a/src/input/base/element.rs
++++ b/src/input/base/element.rs
+@@ -662,7 +662,7 @@
+             )
+         };
+ 
+-        let cursor_height = 0.85 * line_height;
++        let cursor_height = line_height;
+ 
+         for selection in state.selections.iter() {
+             let is_active = selection.id == active_id;
+@@ -3223,7 +3223,15 @@
+         window: &mut Window,
+         cx: &mut App,
+     ) {
+-        let (focus_handle, show_cursor, disabled, selected_range, editor_style, editor_paddings) = {
++        let (
++            focus_handle,
++            show_cursor,
++            disabled,
++            selected_range,
++            editor_style,
++            editor_paddings,
++            show_active_line,
++        ) = {
+             let state = self.state.read(cx);
+             (
+                 state.focus_handle.clone(),
+@@ -3232,6 +3240,7 @@
+                 *state.active_selection(),
+                 state.editor_style.clone(),
+                 state.editor_paddings,
++                state.show_active_line,
+             )
+         };
+         let focused = focus_handle.is_focused(window);
+@@ -3251,6 +3260,7 @@
+         let invisible_top_padding = prepaint.last_layout.visible_top;
+         let active_line_color = editor_style
+             .editor_active_line
++            .filter(|_| show_active_line)
+             .map(|color| if disabled { color.opacity(0.5) } else { color });
+         let editor_background = if disabled {
+             editor_style.background.opacity(0.5)
+@@ -3471,7 +3481,21 @@
+                 prepaint.ghost_lines_height,
+                 editor_paddings,
+             );
+-            window.paint_quad(fill(gutter_bounds, gutter_bg));
++            // The gutter's lower left corner is rounded like the cards the editor sits in, so
++            // its square fill does not show outside a card's curved corner.
++            window.paint_quad(gpui::quad(
++                gutter_bounds,
++                Corners {
++                    top_left: px(0.),
++                    top_right: px(0.),
++                    bottom_right: px(0.),
++                    bottom_left: px(13.),
++                },
++                gutter_bg,
++                gpui::Edges::default(),
++                gpui::transparent_black(),
++                gpui::BorderStyle::default(),
++            ));
+ 
+             // Each item is the normal lines.
+             for (lines, &buffer_line) in line_numbers
+--- a/src/input/base/state.rs
++++ b/src/input/base/state.rs
+@@ -568,6 +568,9 @@
+     ///
+     /// If true, will call some update (for example LSP, Syntax Highlight) before render.
+     _pending_update: bool,
++    /// Whether the cursor's line gets the theme's active-line fill. Recon turns it off for
++    /// text that is not an HTTP message.
++    pub(super) show_active_line: bool,
+     /// A flag to indicate if we should ignore the next completion event.
+     pub(super) silent_replace_text: bool,
+     /// A flag to indicate if we should emit InputEvents.
+@@ -1021,6 +1024,7 @@
+             emit_events: true,
+             _subscriptions,
+             _pending_update: false,
++            show_active_line: true,
+             cursor_line_end_affinity: false,
+             auto_scroll: AutoScroll::default(),
+         }
+@@ -12350,6 +12354,11 @@
+         true
+     }
+ 
++    /// Show or hide the fill behind the cursor's line.
++    pub fn set_active_line(&mut self, show: bool) {
++        self.show_active_line = show;
++    }
++
+     /// Set enable/disable line number.
+     #[doc(hidden)]
+     pub fn line_number(mut self, line_number: bool) -> Self {

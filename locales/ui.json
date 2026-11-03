@@ -1,0 +1,4709 @@
+{
+  "_version": 2,
+  "ui.inspector.query_parameter": {"en":"Query parameter","zh-CN":"查询参数"},
+  "ui.inspector.reset_field": {"en":"Reset field","zh-CN":"重置字段"},
+  "ui.workbench.compare": {"en":"Compare with baseline","zh-CN":"与基线比较"},
+  "ui.workbench.manual": {"en":"Manual · original headers","zh-CN":"手动 · 沿用原始请求头"},
+  "ui.workbench.anonymous": {"en":"Anonymous · credentials removed","zh-CN":"匿名 · 移除身份凭据"},
+  "ui.workbench.missing_profile": {"en":"Missing session profile · sending blocked","zh-CN":"身份会话缺失 · 已阻止发送"},
+  "ui.workbench.unverified": {"en":"Unverified","zh-CN":"未验证"},
+  "ui.workbench.create_group": {"en":"Create group","zh-CN":"创建分组"},
+  "ui.workbench.ungroup": {"en":"Ungroup","zh-CN":"移出分组"},
+  "ui.workbench.rename_group": {"en":"Rename group","zh-CN":"重命名分组"},
+  "ui.workbench.remove_group": {"en":"Remove group","zh-CN":"移除分组"},
+  "ui.workbench.group_name": {"en":"Request group name","zh-CN":"请求分组名称"},
+  "ui.workbench.profile_name": {"en":"Session profile name","zh-CN":"身份会话名称"},
+  "ui.workbench.save_profile": {"en":"Save profile","zh-CN":"保存身份会话"},
+  "ui.workbench.new_profile": {"en":"New profile","zh-CN":"新建身份会话"},
+  "ui.workbench.delete_profile": {"en":"Delete profile","zh-CN":"删除身份会话"},
+  "ui.workbench.discard": {"en":"Discard changes","zh-CN":"放弃修改"},
+  "ui.workbench.credentials": {"en":"Cookie and Authorization values are saved in this project. Profiles remain unverified.","zh-CN":"Cookie 和 Authorization 值保存在当前项目中。身份会话仍为未验证状态。"},
+  "ui.workbench.expiry": {"en":"Expiry","zh-CN":"过期时间"},
+  "ui.traffic_review.marked": {"en":"Marked","zh-CN":"已标记"},
+  "ui.traffic_review.save_note": {"en":"Save note","zh-CN":"保存备注"},
+  "ui.traffic_review.reload": {"en":"Reload","zh-CN":"重新载入"},
+  "ui.traffic_review.load_failed": {"en":"Could not load traffic review: %{error}","zh-CN":"无法载入流量备注与筛选：%{error}"},
+  "ui.traffic_review.save_failed": {"en":"Could not save traffic review: %{error}","zh-CN":"无法保存流量备注与筛选：%{error}"},
+  "ui.compare.previous": {"en":"Previous difference","zh-CN":"上一处差异"},
+  "ui.compare.next": {"en":"Next difference","zh-CN":"下一处差异"},
+  "ui.compare.only": {"en":"Only differences","zh-CN":"只看差异"},
+  "ui.compare.pin": {"en":"Pin baseline","zh-CN":"固定基线"},
+  "ui.compare.rules": {"en":"Ignore rules","zh-CN":"忽略规则"},
+  "ui.compare.enable_rules": {"en":"Enable rules","zh-CN":"启用规则"},
+  "ui.compare.apply_rule": {"en":"Apply rule","zh-CN":"应用规则"},
+  "ui.compare.edit_rule": {"en":"Edit rule","zh-CN":"编辑规则"},
+  "ui.compare.remove_rule": {"en":"Remove rule","zh-CN":"移除规则"},
+  "ui.compare.expand": {"en":"unchanged lines · Expand","zh-CN":"行相同内容 · 展开"},
+  "ui.compare.json_error": {"en":"JSON rules could not be applied; original content is shown.","zh-CN":"JSON 规则无法应用，当前显示原始内容。"},
+  "ui.intruder.configuration": {"en":"Configuration","zh-CN":"配置"},
+  "ui.intruder.inputs": {"en":"Run inputs","zh-CN":"本轮输入"},
+  "ui.intruder.all": {"en":"All results","zh-CN":"全部结果"},
+  "ui.intruder.anomalies": {"en":"Anomalies","zh-CN":"异常值"},
+  "ui.intruder.matched": {"en":"Matched","zh-CN":"已匹配"},
+  "ui.intruder.extracted": {"en":"Extracted","zh-CN":"已提取"},
+  "ui.inspector.title": {"en":"Inspector","zh-CN":"字段检查器"},
+  "ui.inspector.refresh": {"en":"Refresh fields","zh-CN":"刷新字段"},
+  "ui.inspector.hide": {"en":"Hide Inspector","zh-CN":"隐藏字段检查器"},
+  "ui.inspector.query": {"en":"Query","zh-CN":"查询参数"},
+  "ui.inspector.header": {"en":"Header","zh-CN":"请求头"},
+  "ui.inspector.cookie": {"en":"Cookie","zh-CN":"Cookie"},
+  "ui.inspector.json": {"en":"JSON","zh-CN":"JSON"},
+  "ui.inspector.form": {"en":"Form","zh-CN":"表单"},
+  "ui.inspector.original_raw": {"en":"Original raw value","zh-CN":"原始值"},
+  "ui.inspector.original_decoded": {"en":"Original decoded value","zh-CN":"原始解码值"},
+  "ui.inspector.raw_mode": {"en":"Raw value","zh-CN":"原始值编辑"},
+  "ui.inspector.decoded_mode": {"en":"Decoded value","zh-CN":"解码值编辑"},
+  "ui.inspector.preview": {"en":"Encoding preview","zh-CN":"编码预览"},
+  "ui.inspector.copy_raw": {"en":"Copy raw value","zh-CN":"复制原始值"},
+  "ui.inspector.copy_decoded": {"en":"Copy decoded value","zh-CN":"复制解码值"},
+  "ui.inspector.disable": {"en":"Disable field","zh-CN":"禁用字段"},
+  "ui.inspector.restore": {"en":"Restore last field","zh-CN":"恢复上一个字段"},
+  "ui.inspector.disabled_field": {"en":"Last disabled field","zh-CN":"上一个禁用字段"},
+  "ui.inspector.mark": {"en":"Mark for Intruder","zh-CN":"标记到 Intruder"},
+  "ui.inspector.origin": {"en":"Inspector field","zh-CN":"检查器字段"},
+  "ui.inspector.unloaded": {"en":"Refresh fields to inspect this request.","zh-CN":"刷新字段以检查此请求。"},
+  "ui.inspector.stale": {"en":"Raw request changed. Refresh the Inspector before applying.","zh-CN":"原始请求已更改。请刷新字段检查器后再应用。"},
+  "ui.inspector.readonly": {"en":"This field is readonly. Edit the Raw request instead.","zh-CN":"此字段为只读。请直接编辑原始请求。"},
+  "ui.inspector.invalid_encoding": {"en":"Invalid percent encoding or UTF-8. Edit the raw value instead.","zh-CN":"百分号编码或 UTF-8 无效。请改为编辑原始值。"},
+  "ui.inspector.invalid_header": {"en":"Header values cannot contain line breaks or control characters.","zh-CN":"请求头值不能包含换行或控制字符。"},
+  "ui.inspector.invalid_cookie": {"en":"Cookie values must use valid cookie octets without separators or line breaks.","zh-CN":"Cookie 值只能包含合法字节，不能包含分隔符或换行。"},
+  "ui.inspector.invalid_json": {"en":"Enter a valid JSON value. Strings require JSON quotes in raw mode.","zh-CN":"请输入有效的 JSON 值。原始值模式下，字符串需要 JSON 引号。"},
+  "ui.inspector.invalid_range": {"en":"The field range is no longer valid. Refresh the Inspector.","zh-CN":"字段范围已失效。请刷新字段检查器。"},
+  "ui.inspector.incomplete": {"en":"Incomplete HTTP request. Inspector is readonly.","zh-CN":"HTTP 请求不完整。字段检查器为只读。"},
+  "ui.inspector.unknown_body": {"en":"Unknown or encoded body. Edit the Raw request instead.","zh-CN":"请求体格式未知或已经编码。请直接编辑原始请求。"},
+  "ui.inspector.invalid_body": {"en":"Invalid JSON body. Edit the Raw request instead.","zh-CN":"JSON 请求体无效。请直接编辑原始请求。"},
+  "ui.inspector.dirty_refresh": {"en":"Apply or reset the current field before refreshing.","zh-CN":"请先应用或重置当前字段，再刷新。"},
+  "ui.inspector.dirty_selection": {"en":"Apply or reset the current field before selecting another.","zh-CN":"请先应用或重置当前字段，再选择其他字段。"},
+  "ui.inspector.dirty_mode": {"en":"Apply or reset the current field before changing encoding mode.","zh-CN":"请先应用或重置当前字段，再切换编码模式。"},
+  "ui.inspector.dirty_disable": {"en":"Apply or reset the current field before disabling it.","zh-CN":"请先应用或重置当前字段，再禁用。"},
+  "ui.inspector.dirty_restore": {"en":"Apply or reset the current field before restoring it.","zh-CN":"请先应用或重置当前字段，再恢复。"},
+  "ui.inspector.restore_conflict": {"en":"Request changed since disable. Undo later Raw edits before restoring.","zh-CN":"禁用后请求已更改。请先在原始请求中撤销后续编辑，再恢复字段。"},
+  "ui.inspector.dirty_mark": {"en":"Apply or reset the current field before marking it.","zh-CN":"请先应用或重置当前字段，再标记。"},
+  "ui.inspector.existing_markers": {"en":"Raw request already contains Intruder markers. Edit the Intruder template directly.","zh-CN":"原始请求已包含 Intruder 标记。请直接编辑 Intruder 模板。"},
+  "ui.about.release_notes": {
+    "en": "Release notes",
+    "zh-CN": "更新内容"
+  },
+  "ui.mcp.pill_error": {
+    "en": "The MCP server could not start — click to open MCP",
+    "zh-CN": "MCP 服务未能启动——点击打开 MCP"
+  },
+  "ui.evidence.details": {
+    "en": "Evidence details",
+    "zh-CN": "证据详情"
+  },
+  "ui.repeater.tab_unsent": {
+    "en": "Changed since the last send",
+    "zh-CN": "上次发送后已修改"
+  },
+  "ui.repeater.tab_finished": {
+    "en": "Finished in the background",
+    "zh-CN": "已在后台完成"
+  },
+  "ui.mcp.activity": {
+    "en": "Activity",
+    "zh-CN": "调用记录"
+  },
+  "ui.mcp.context": {
+    "en": "Shared requests",
+    "zh-CN": "已分享请求"
+  },
+  "ui.mcp.tools": {
+    "en": "Tools",
+    "zh-CN": "工具"
+  },
+  "ui.mcp.settings": {
+    "en": "Setup",
+    "zh-CN": "连接与权限"
+  },
+  "ui.mcp.connection": {
+    "en": "Connection",
+    "zh-CN": "连接配置"
+  },
+  "ui.mcp.permissions": {
+    "en": "Permissions",
+    "zh-CN": "操作权限"
+  },
+  "ui.mcp.connect_agent": {
+    "en": "Connect an agent",
+    "zh-CN": "连接 Agent"
+  },
+  "ui.mcp.listening": {
+    "en": "Listening",
+    "zh-CN": "已监听"
+  },
+  "ui.mcp.stopped": {
+    "en": "Server off",
+    "zh-CN": "服务已停用"
+  },
+  "ui.mcp.service_error": {
+    "en": "Connection error",
+    "zh-CN": "连接异常"
+  },
+  "ui.mcp.not_listening": {
+    "en": "Not listening",
+    "zh-CN": "尚未监听"
+  },
+  "ui.mcp.recent_clients": {
+    "en": "Recent clients",
+    "zh-CN": "最近调用的客户端"
+  },
+  "ui.mcp.no_client_calls": {
+    "en": "Clients appear after their first call. This is call history, not a live connection list.",
+    "zh-CN": "客户端首次调用后会出现在这里，此处展示调用记录。"
+  },
+  "ui.mcp.client_last_call": {
+    "en": "%{count} calls · Last call %{time}",
+    "zh-CN": "%{count} 次调用 · 最近调用 %{time}"
+  },
+  "ui.mcp.endpoint": {
+    "en": "Endpoint",
+    "zh-CN": "服务地址"
+  },
+  "ui.mcp.token": {
+    "en": "Token",
+    "zh-CN": "访问 Token"
+  },
+  "ui.mcp.port": {
+    "en": "Port",
+    "zh-CN": "监听端口"
+  },
+  "ui.mcp.loopback": {
+    "en": "Available on this machine only",
+    "zh-CN": "仅允许本机连接"
+  },
+  "ui.mcp.no_token": {
+    "en": "Enable the server to generate a token",
+    "zh-CN": "开启服务后生成 Token"
+  },
+  "ui.mcp.copy_configuration": {
+    "en": "Copy configuration",
+    "zh-CN": "复制连接配置"
+  },
+  "ui.mcp.configuration_copied": {
+    "en": "Connection configuration copied",
+    "zh-CN": "已复制连接配置"
+  },
+  "ui.mcp.configuration_help": {
+    "en": "Paste this configuration into your client. The copied configuration includes the full Token; the preview is masked.",
+    "zh-CN": "将配置粘贴到客户端。复制内容包含完整 Token，预览仅显示掩码。"
+  },
+  "ui.mcp.enable_for_token": {
+    "en": "Enable the server above to generate a Token, then copy the configuration.",
+    "zh-CN": "先开启顶部的服务开关生成 Token，再复制连接配置。"
+  },
+  "ui.context.instructions_hint": {
+    "en": "Add instructions for this snapshot",
+    "zh-CN": "为这份快照补充说明"
+  },
+  "ui.context.empty_hint": {
+    "en": "Right-click a request in Proxy or Repeater and choose Copy for Agent.",
+    "zh-CN": "在 Proxy 或 Repeater 中右键请求，选择“复制给 Agent”。"
+  },
+  "ui.context.share": {
+    "en": "Copy for Agent",
+    "zh-CN": "复制给 Agent"
+  },
+  "ui.context.copy_reference": {
+    "en": "Copy reference",
+    "zh-CN": "复制引用"
+  },
+  "ui.context.copy_instruction": {
+    "en": "Copy for Agent",
+    "zh-CN": "复制给 Agent"
+  },
+  "ui.findings.share_save_first": {
+    "en": "Save your edits before copying for Agent",
+    "zh-CN": "请先保存修改，再复制给 Agent"
+  },
+  "ui.findings.share_instruction": {
+    "en": "Recon Finding · %{project}\n%{title}\nget_finding %{arguments}",
+    "zh-CN": "Recon Finding · %{project}\n%{title}\nget_finding %{arguments}"
+  },
+  "ui.context.copied": {
+    "en": "Copied Agent reference",
+    "zh-CN": "已复制 Agent 引用"
+  },
+  "ui.context.shared": {
+    "en": "Snapshot saved · Reference copied",
+    "zh-CN": "已保存快照并复制引用"
+  },
+  "ui.context.link_resources": {
+    "en": "Link Resources (%{count})",
+    "zh-CN": "关联 Resources（%{count}）"
+  },
+  "ui.context.resources_empty": {
+    "en": "Add project guides or credentials in Resources first",
+    "zh-CN": "先在 Resources 添加项目指南或凭据"
+  },
+  "ui.context.resource_missing": {
+    "en": "%{name} · Missing",
+    "zh-CN": "%{name} · 已缺失"
+  },
+  "ui.context.response_absent": {
+    "en": "No captured response",
+    "zh-CN": "尚未采集响应"
+  },
+  "ui.context.response_same_exchange": {
+    "en": "Response from the same exchange",
+    "zh-CN": "响应来自同一次交互"
+  },
+  "ui.context.response_previous_send": {
+    "en": "Response from a previous send; may differ from this draft",
+    "zh-CN": "响应来自上一次发送，可能与当前草稿不对应"
+  },
+  "ui.context.response_unknown": {
+    "en": "Request–response relationship is unverified",
+    "zh-CN": "请求与响应的对应关系尚未确认"
+  },
+  "ui.nav.dashboard": {
+    "en": "Dashboard",
+    "zh-CN": "Dashboard"
+  },
+  "ui.nav.repeater": {
+    "en": "Repeater",
+    "zh-CN": "Repeater"
+  },
+  "ui.nav.proxy": {
+    "en": "Proxy",
+    "zh-CN": "Proxy"
+  },
+  "ui.nav.target": {
+    "en": "Target",
+    "zh-CN": "Target"
+  },
+  "ui.nav.comparer": {
+    "en": "Comparer",
+    "zh-CN": "Comparer"
+  },
+  "ui.nav.decoder": {
+    "en": "Decoder",
+    "zh-CN": "Decoder"
+  },
+  "ui.nav.logger": {
+    "en": "Logger",
+    "zh-CN": "Logger"
+  },
+  "ui.nav.findings": {
+    "en": "Findings",
+    "zh-CN": "Findings"
+  },
+  "ui.nav.projects": {
+    "en": "Projects",
+    "zh-CN": "Projects"
+  },
+  "ui.nav.intruder": {
+    "en": "Intruder",
+    "zh-CN": "Intruder"
+  },
+  "ui.nav.tools": {
+    "en": "Tools",
+    "zh-CN": "工具管理"
+  },
+  "ui.nav.workspace": {
+    "en": "Workspace",
+    "zh-CN": "工作空间"
+  },
+  "ui.nav.settings": {
+    "en": "Settings",
+    "zh-CN": "Settings"
+  },
+  "ui.nav.appearance": {
+    "en": "General",
+    "zh-CN": "通用"
+  },
+  "ui.nav.editor": {
+    "en": "Editor",
+    "zh-CN": "编辑器"
+  },
+  "ui.nav.network": {
+    "en": "Network",
+    "zh-CN": "网络"
+  },
+  "ui.nav.intercept": {
+    "en": "Intercept",
+    "zh-CN": "暂缓收发"
+  },
+  "ui.nav.history": {
+    "en": "HTTP history",
+    "zh-CN": "请求历史"
+  },
+  "ui.nav.sockets": {
+    "en": "WebSockets",
+    "zh-CN": "WebSocket"
+  },
+  "ui.nav.scope": {
+    "en": "Scope",
+    "zh-CN": "Scope"
+  },
+  "ui.nav.site_map": {
+    "en": "Site map",
+    "zh-CN": "网站结构"
+  },
+  "ui.nav.activity": {
+    "en": "Activity",
+    "zh-CN": "调用记录"
+  },
+  "ui.nav.context": {
+    "en": "Context",
+    "zh-CN": "Context"
+  },
+  "ui.nav.requests": {
+    "en": "Request",
+    "zh-CN": "请求"
+  },
+  "ui.nav.responses": {
+    "en": "Response",
+    "zh-CN": "响应"
+  },
+  "ui.nav.arguments": {
+    "en": "Arguments",
+    "zh-CN": "输入参数"
+  },
+  "ui.nav.result": {
+    "en": "Result",
+    "zh-CN": "返回结果"
+  },
+  "ui.nav.input": {
+    "en": "Input",
+    "zh-CN": "输入内容"
+  },
+  "ui.nav.output": {
+    "en": "Output",
+    "zh-CN": "转换结果"
+  },
+  "ui.nav.details": {
+    "en": "Details",
+    "zh-CN": "详细信息"
+  },
+  "ui.nav.evidence": {
+    "en": "Evidence",
+    "zh-CN": "相关证据"
+  },
+  "ui.nav.history_tab": {
+    "en": "History",
+    "zh-CN": "修改记录"
+  },
+  "ui.nav.events": {
+    "en": "Event log",
+    "zh-CN": "运行记录"
+  },
+  "ui.nav.connections": {
+    "en": "Connections",
+    "zh-CN": "实时连接"
+  },
+  "ui.nav.messages": {
+    "en": "Messages",
+    "zh-CN": "消息记录"
+  },
+  "ui.nav.message": {
+    "en": "Message",
+    "zh-CN": "消息内容"
+  },
+  "ui.nav.handshake": {
+    "en": "Handshake",
+    "zh-CN": "握手"
+  },
+  "ui.nav.shortcut_list": {
+    "en": "Shortcuts",
+    "zh-CN": "快捷操作"
+  },
+  "ui.nav.navigation": {
+    "en": "Navigation",
+    "zh-CN": "页面切换"
+  },
+  "ui.nav.general": {
+    "en": "General",
+    "zh-CN": "常用操作"
+  },
+  "ui.menu.file": {
+    "en": "File",
+    "zh-CN": "文件"
+  },
+  "ui.action.edit_info": {
+    "en": "Edit info",
+    "zh-CN": "编辑信息"
+  },
+  "ui.menu.edit": {
+    "en": "Edit",
+    "zh-CN": "编辑"
+  },
+  "ui.menu.view": {
+    "en": "View",
+    "zh-CN": "显示"
+  },
+  "ui.menu.window": {
+    "en": "Window",
+    "zh-CN": "窗口"
+  },
+  "ui.menu.help": {
+    "en": "Help",
+    "zh-CN": "帮助"
+  },
+  "ui.menu.convert": {
+    "en": "Convert",
+    "zh-CN": "内容转换"
+  },
+  "ui.menu.services": {
+    "en": "Services",
+    "zh-CN": "系统服务"
+  },
+  "ui.menu.about": {
+    "en": "About Recon",
+    "zh-CN": "关于软件"
+  },
+  "ui.menu.close_settings": {
+    "en": "Close Settings",
+    "zh-CN": "关闭设置"
+  },
+  "ui.menu.hide_app": {
+    "en": "Hide Recon",
+    "zh-CN": "隐藏软件"
+  },
+  "ui.menu.hide_others": {
+    "en": "Hide Others",
+    "zh-CN": "隐藏其他"
+  },
+  "ui.menu.quit": {
+    "en": "Quit Recon",
+    "zh-CN": "退出软件"
+  },
+  "ui.menu.new_tab": {
+    "en": "New Tab",
+    "zh-CN": "新建标签"
+  },
+  "ui.menu.close_tab": {
+    "en": "Close Tab",
+    "zh-CN": "关闭标签"
+  },
+  "ui.menu.save_workspace": {
+    "en": "Save workspace",
+    "zh-CN": "保存工作"
+  },
+  "ui.menu.reopen_tab": {
+    "en": "Reopen Closed Tab",
+    "zh-CN": "恢复标签"
+  },
+  "ui.menu.rename_tab": {
+    "en": "Rename Tab",
+    "zh-CN": "标签改名"
+  },
+  "ui.menu.clear_log": {
+    "en": "Clear Logger",
+    "zh-CN": "清空 Logger"
+  },
+  "ui.menu.undo": {
+    "en": "Undo",
+    "zh-CN": "撤销"
+  },
+  "ui.menu.redo": {
+    "en": "Redo",
+    "zh-CN": "重做"
+  },
+  "ui.menu.copy": {
+    "en": "Copy",
+    "zh-CN": "复制"
+  },
+  "ui.menu.paste": {
+    "en": "Paste",
+    "zh-CN": "粘贴"
+  },
+  "ui.menu.select_all": {
+    "en": "Select All",
+    "zh-CN": "全部选中"
+  },
+  "ui.menu.find_next": {
+    "en": "Find Next",
+    "zh-CN": "下一处"
+  },
+  "ui.menu.find_previous": {
+    "en": "Find Previous",
+    "zh-CN": "上一处"
+  },
+  "ui.menu.ignore_case": {
+    "en": "Ignore Case",
+    "zh-CN": "忽略大小"
+  },
+  "ui.menu.match_case": {
+    "en": "Match Case",
+    "zh-CN": "区分大小"
+  },
+  "ui.menu.any_word_part": {
+    "en": "Match Any Part of a Word",
+    "zh-CN": "部分匹配"
+  },
+  "ui.menu.whole_word": {
+    "en": "Match Whole Word",
+    "zh-CN": "整词匹配"
+  },
+  "ui.menu.no_redirect": {
+    "en": "Do Not Follow Redirects",
+    "zh-CN": "停止跳转"
+  },
+  "ui.menu.redirect": {
+    "en": "Follow Redirects",
+    "zh-CN": "跟随跳转"
+  },
+  "ui.menu.redirect_once": {
+    "en": "Follow Redirection",
+    "zh-CN": "继续跳转"
+  },
+  "ui.menu.format_body": {
+    "en": "Format Body",
+    "zh-CN": "整理正文"
+  },
+  "ui.menu.minify_body": {
+    "en": "Minify Body",
+    "zh-CN": "压缩正文"
+  },
+  "ui.menu.add_header": {
+    "en": "Add Header",
+    "zh-CN": "添加头部"
+  },
+  "ui.menu.change_method": {
+    "en": "Change Method",
+    "zh-CN": "切换方式"
+  },
+  "ui.menu.edit_target": {
+    "en": "Edit Target",
+    "zh-CN": "修改目标"
+  },
+  "ui.menu.copy_curl": {
+    "en": "Copy as curl",
+    "zh-CN": "复制 curl"
+  },
+  "ui.menu.paste_curl": {
+    "en": "Paste from curl",
+    "zh-CN": "粘贴 curl"
+  },
+  "ui.menu.copy_response_body": {
+    "en": "Copy Response Body",
+    "zh-CN": "复制正文"
+  },
+  "ui.menu.save_response": {
+    "en": "Save Response",
+    "zh-CN": "保存响应"
+  },
+  "ui.menu.previous_request": {
+    "en": "Previous in History",
+    "zh-CN": "上一请求"
+  },
+  "ui.menu.next_request": {
+    "en": "Next in History",
+    "zh-CN": "下一请求"
+  },
+  "ui.menu.url_encode": {
+    "en": "URL Encode",
+    "zh-CN": "网址编码"
+  },
+  "ui.menu.url_decode": {
+    "en": "URL Decode",
+    "zh-CN": "网址解码"
+  },
+  "ui.menu.base64_encode": {
+    "en": "Base64 Encode",
+    "zh-CN": "Base64 编码"
+  },
+  "ui.menu.base64_decode": {
+    "en": "Base64 Decode",
+    "zh-CN": "Base64 解码"
+  },
+  "ui.menu.html_encode": {
+    "en": "HTML Encode",
+    "zh-CN": "HTML 编码"
+  },
+  "ui.menu.html_decode": {
+    "en": "HTML Decode",
+    "zh-CN": "HTML 解码"
+  },
+  "ui.menu.proxy_off": {
+    "en": "Turn Proxy Off",
+    "zh-CN": "关闭 Proxy"
+  },
+  "ui.menu.proxy_on": {
+    "en": "Turn Proxy On",
+    "zh-CN": "开启 Proxy"
+  },
+  "ui.menu.intercept_off": {
+    "en": "Turn Intercept Off",
+    "zh-CN": "恢复收发"
+  },
+  "ui.menu.intercept_on": {
+    "en": "Turn Intercept On",
+    "zh-CN": "暂缓收发"
+  },
+  "ui.menu.clear_proxy": {
+    "en": "Clear Proxy History",
+    "zh-CN": "清空 Proxy 历史"
+  },
+  "ui.menu.save_certificate": {
+    "en": "Save Root Certificate",
+    "zh-CN": "保存证书"
+  },
+  "ui.menu.reset_proxy": {
+    "en": "Reset Proxy Settings",
+    "zh-CN": "还原 Proxy 设置"
+  },
+  "ui.menu.palette": {
+    "en": "Command Palette",
+    "zh-CN": "快捷操作"
+  },
+  "ui.menu.hide_sidebar": {
+    "en": "Hide Sidebar",
+    "zh-CN": "隐藏侧栏"
+  },
+  "ui.menu.show_sidebar": {
+    "en": "Show Sidebar",
+    "zh-CN": "显示侧栏"
+  },
+  "ui.menu.columns": {
+    "en": "Side by Side",
+    "zh-CN": "左右排列"
+  },
+  "ui.menu.rows": {
+    "en": "Stacked",
+    "zh-CN": "上下排列"
+  },
+  "ui.menu.tabs": {
+    "en": "Tabs",
+    "zh-CN": "标签切换"
+  },
+  "ui.menu.opaque": {
+    "en": "Use Opaque Background",
+    "zh-CN": "关闭透明"
+  },
+  "ui.menu.translucent": {
+    "en": "Use Translucent Background",
+    "zh-CN": "开启透明"
+  },
+  "ui.menu.even_split": {
+    "en": "Even Split",
+    "zh-CN": "均分面板"
+  },
+  "ui.menu.unwrap_request": {
+    "en": "Unwrap Request",
+    "zh-CN": "取消换行"
+  },
+  "ui.menu.wrap_request": {
+    "en": "Wrap Request",
+    "zh-CN": "请求换行"
+  },
+  "ui.menu.unwrap_response": {
+    "en": "Unwrap Response",
+    "zh-CN": "取消换行"
+  },
+  "ui.menu.wrap_response": {
+    "en": "Wrap Response",
+    "zh-CN": "响应换行"
+  },
+  "ui.menu.to_repeater": {
+    "en": "Send to Repeater",
+    "zh-CN": "发送到 Repeater"
+  },
+  "ui.menu.next_tab": {
+    "en": "Next Tab",
+    "zh-CN": "下一标签"
+  },
+  "ui.menu.previous_tab": {
+    "en": "Previous Tab",
+    "zh-CN": "上一标签"
+  },
+  "ui.menu.minimize": {
+    "en": "Minimize",
+    "zh-CN": "最小化"
+  },
+  "ui.menu.zoom": {
+    "en": "Zoom",
+    "zh-CN": "放大窗口"
+  },
+  "ui.menu.check_updates": {
+    "en": "Check for Updates…",
+    "zh-CN": "检查更新"
+  },
+  "ui.menu.release_notes": {
+    "en": "Release Notes",
+    "zh-CN": "更新内容"
+  },
+  "ui.menu.documentation": {
+    "en": "Documentation",
+    "zh-CN": "使用帮助"
+  },
+  "ui.menu.shortcuts": {
+    "en": "Keyboard Shortcuts",
+    "zh-CN": "快捷键"
+  },
+  "ui.menu.report_issue": {
+    "en": "Report an Issue…",
+    "zh-CN": "反馈问题"
+  },
+  "ui.menu.rotate_token": {
+    "en": "Regenerate MCP Token",
+    "zh-CN": "更换 MCP Token"
+  },
+  "ui.menu.to_comparer": {
+    "en": "Send to Comparer",
+    "zh-CN": "发送到 Comparer"
+  },
+  "ui.menu.to_intruder": {
+    "en": "Send to Intruder",
+    "zh-CN": "发送到 Intruder"
+  },
+  "ui.menu.to_finding": {
+    "en": "Add to Findings",
+    "zh-CN": "添加到 Findings"
+  },
+  "ui.menu.to_scope": {
+    "en": "Add host to scope",
+    "zh-CN": "添加到 Scope"
+  },
+  "ui.menu.copy_url": {
+    "en": "Copy URL",
+    "zh-CN": "复制地址"
+  },
+  "ui.menu.copy_body": {
+    "en": "Copy body",
+    "zh-CN": "复制正文"
+  },
+  "ui.menu.copy_selection": {
+    "en": "Copy selection",
+    "zh-CN": "复制选中"
+  },
+  "ui.menu.copy_title": {
+    "en": "Copy title",
+    "zh-CN": "复制标题"
+  },
+  "ui.menu.copy_markdown": {
+    "en": "Copy as Markdown",
+    "zh-CN": "复制报告"
+  },
+  "ui.menu.copy_request": {
+    "en": "Copy request",
+    "zh-CN": "复制请求"
+  },
+  "ui.menu.copy_response": {
+    "en": "Copy response",
+    "zh-CN": "复制响应"
+  },
+  "ui.menu.copy_arguments": {
+    "en": "Copy arguments",
+    "zh-CN": "复制参数"
+  },
+  "ui.menu.copy_result": {
+    "en": "Copy result",
+    "zh-CN": "复制结果"
+  },
+  "ui.menu.copy_output": {
+    "en": "Copy output",
+    "zh-CN": "复制输出"
+  },
+  "ui.menu.no_colour": {
+    "en": "No colour",
+    "zh-CN": "取消标色"
+  },
+  "ui.menu.close_others": {
+    "en": "Close others",
+    "zh-CN": "关闭其他"
+  },
+  "ui.menu.delete": {
+    "en": "Delete…",
+    "zh-CN": "删除"
+  },
+  "ui.menu.format_selection": {
+    "en": "Format body",
+    "zh-CN": "整理正文"
+  },
+  "ui.menu.minify_selection": {
+    "en": "Minify body",
+    "zh-CN": "压缩正文"
+  },
+  "ui.menu.add_request_header": {
+    "en": "Add header",
+    "zh-CN": "添加头部"
+  },
+  "ui.menu.change_request_method": {
+    "en": "Change method",
+    "zh-CN": "切换方式"
+  },
+  "ui.menu.response_pretty": {
+    "en": "Pretty",
+    "zh-CN": "Pretty"
+  },
+  "ui.menu.response_headers": {
+    "en": "Headers",
+    "zh-CN": "Headers"
+  },
+  "ui.menu.response_body": {
+    "en": "Body",
+    "zh-CN": "Body"
+  },
+  "ui.common.open": {
+    "en": "Open",
+    "zh-CN": "打开"
+  },
+  "ui.common.close": {
+    "en": "Close",
+    "zh-CN": "关闭"
+  },
+  "ui.common.done": {
+    "en": "Done",
+    "zh-CN": "完成"
+  },
+  "ui.common.cancel": {
+    "en": "Cancel",
+    "zh-CN": "取消"
+  },
+  "ui.common.save": {
+    "en": "Save",
+    "zh-CN": "保存"
+  },
+  "ui.common.delete": {
+    "en": "Delete",
+    "zh-CN": "删除"
+  },
+  "ui.common.remove": {
+    "en": "Remove",
+    "zh-CN": "移除"
+  },
+  "ui.common.clear": {
+    "en": "Clear",
+    "zh-CN": "清空"
+  },
+  "ui.common.rename": {
+    "en": "Rename",
+    "zh-CN": "改名"
+  },
+  "ui.common.reset": {
+    "en": "Reset",
+    "zh-CN": "还原设置"
+  },
+  "ui.common.regenerate": {
+    "en": "Regenerate",
+    "zh-CN": "重新生成"
+  },
+  "ui.common.rotate": {
+    "en": "Rotate",
+    "zh-CN": "更换 Token"
+  },
+  "ui.common.send": {
+    "en": "Send",
+    "zh-CN": "发送"
+  },
+  "ui.common.resend": {
+    "en": "Resend",
+    "zh-CN": "重新发送"
+  },
+  "ui.common.forward": {
+    "en": "Forward",
+    "zh-CN": "继续收发"
+  },
+  "ui.common.drop": {
+    "en": "Drop",
+    "zh-CN": "停止收发"
+  },
+  "ui.common.forward_all": {
+    "en": "Forward all",
+    "zh-CN": "全部放行"
+  },
+  "ui.common.drop_all": {
+    "en": "Drop all",
+    "zh-CN": "全部停止"
+  },
+  "ui.common.find": {
+    "en": "Find",
+    "zh-CN": "查找"
+  },
+  "ui.common.find_in": {
+    "en": "Find in",
+    "zh-CN": "查找位置"
+  },
+  "ui.common.wrap": {
+    "en": "Wrap",
+    "zh-CN": "自动换行"
+  },
+  "ui.common.previous": {
+    "en": "Previous",
+    "zh-CN": "上一项"
+  },
+  "ui.common.next": {
+    "en": "Next",
+    "zh-CN": "下一项"
+  },
+  "ui.common.pause": {
+    "en": "Pause",
+    "zh-CN": "暂停"
+  },
+  "ui.common.resume": {
+    "en": "Resume",
+    "zh-CN": "继续"
+  },
+  "ui.common.stop": {
+    "en": "Stop",
+    "zh-CN": "停止"
+  },
+  "ui.common.start": {
+    "en": "Start",
+    "zh-CN": "开始"
+  },
+  "ui.common.edit": {
+    "en": "Edit",
+    "zh-CN": "编辑"
+  },
+  "ui.common.discard": {
+    "en": "Discard",
+    "zh-CN": "放弃修改"
+  },
+  "ui.common.apply": {
+    "en": "Apply",
+    "zh-CN": "应用"
+  },
+  "ui.common.confirmed": {
+    "en": "Confirmed",
+    "zh-CN": "已确认"
+  },
+  "ui.common.closed": {
+    "en": "Closed",
+    "zh-CN": "已关闭"
+  },
+  "ui.common.enabled": {
+    "en": "Enabled",
+    "zh-CN": "已启用"
+  },
+  "ui.common.disabled": {
+    "en": "Disabled",
+    "zh-CN": "已停用"
+  },
+  "ui.common.running": {
+    "en": "Running",
+    "zh-CN": "正在运行"
+  },
+  "ui.common.running_progress": {
+    "en": "Running…",
+    "zh-CN": "正在运行"
+  },
+  "ui.common.saved": {
+    "en": "Saved",
+    "zh-CN": "已保存"
+  },
+  "ui.common.copied": {
+    "en": "Copied",
+    "zh-CN": "已复制"
+  },
+  "ui.common.unsaved": {
+    "en": "Unsaved changes",
+    "zh-CN": "尚未保存"
+  },
+  "ui.common.light": {
+    "en": "Light",
+    "zh-CN": "浅色"
+  },
+  "ui.common.dark": {
+    "en": "Dark",
+    "zh-CN": "深色"
+  },
+  "ui.common.system": {
+    "en": "System",
+    "zh-CN": "跟随系统"
+  },
+  "ui.common.restore_last": {
+    "en": "As last left",
+    "zh-CN": "保持上次"
+  },
+  "ui.common.hide": {
+    "en": "Hide",
+    "zh-CN": "隐藏"
+  },
+  "ui.common.show": {
+    "en": "Show",
+    "zh-CN": "显示"
+  },
+  "ui.common.text": {
+    "en": "Text",
+    "zh-CN": "文本"
+  },
+  "ui.common.integer": {
+    "en": "Integer",
+    "zh-CN": "整数"
+  },
+  "ui.common.boolean": {
+    "en": "Boolean",
+    "zh-CN": "开关值"
+  },
+  "ui.common.required": {
+    "en": "Required",
+    "zh-CN": "必填"
+  },
+  "ui.common.value": {
+    "en": "Value",
+    "zh-CN": "参数值"
+  },
+  "ui.common.name": {
+    "en": "Name",
+    "zh-CN": "名称"
+  },
+  "ui.common.description": {
+    "en": "Description",
+    "zh-CN": "详细说明"
+  },
+  "ui.common.title": {
+    "en": "Title",
+    "zh-CN": "标题"
+  },
+  "ui.common.time": {
+    "en": "Time",
+    "zh-CN": "时间"
+  },
+  "ui.common.change": {
+    "en": "Change",
+    "zh-CN": "改动内容"
+  },
+  "ui.common.method": {
+    "en": "Method",
+    "zh-CN": "请求方式"
+  },
+  "ui.common.status": {
+    "en": "Status",
+    "zh-CN": "状态"
+  },
+  "ui.common.severity": {
+    "en": "Severity",
+    "zh-CN": "严重程度"
+  },
+  "ui.common.duration": {
+    "en": "Duration",
+    "zh-CN": "耗时"
+  },
+  "ui.common.size": {
+    "en": "Size",
+    "zh-CN": "大小"
+  },
+  "ui.common.length": {
+    "en": "Length",
+    "zh-CN": "长度"
+  },
+  "ui.common.host": {
+    "en": "Host",
+    "zh-CN": "网站"
+  },
+  "ui.common.hosts": {
+    "en": "Hosts",
+    "zh-CN": "网站列表"
+  },
+  "ui.common.path": {
+    "en": "Path",
+    "zh-CN": "路径"
+  },
+  "ui.common.type": {
+    "en": "Type",
+    "zh-CN": "内容类型"
+  },
+  "ui.common.tool": {
+    "en": "Tool",
+    "zh-CN": "来源工具"
+  },
+  "ui.common.direction": {
+    "en": "Direction",
+    "zh-CN": "收发方向"
+  },
+  "ui.common.data": {
+    "en": "Data",
+    "zh-CN": "消息内容"
+  },
+  "ui.common.state": {
+    "en": "State",
+    "zh-CN": "连接状态"
+  },
+  "ui.common.opened": {
+    "en": "Opened",
+    "zh-CN": "连接时间"
+  },
+  "ui.common.created": {
+    "en": "Created",
+    "zh-CN": "创建时间"
+  },
+  "ui.common.updated": {
+    "en": "Updated",
+    "zh-CN": "更新时间"
+  },
+  "ui.common.source": {
+    "en": "Source",
+    "zh-CN": "来源"
+  },
+  "ui.common.origin": {
+    "en": "Origin",
+    "zh-CN": "来源"
+  },
+  "ui.common.port": {
+    "en": "Port",
+    "zh-CN": "端口"
+  },
+  "ui.common.syntax": {
+    "en": "Syntax",
+    "zh-CN": "筛选写法"
+  },
+  "ui.common.query": {
+    "en": "Query",
+    "zh-CN": "筛选条件"
+  },
+  "ui.common.current": {
+    "en": "Current",
+    "zh-CN": "当前项目"
+  },
+  "ui.common.unavailable": {
+    "en": "Unavailable",
+    "zh-CN": "暂不可用"
+  },
+  "ui.common.medium": {
+    "en": "Medium",
+    "zh-CN": "中危"
+  },
+  "ui.common.high": {
+    "en": "High",
+    "zh-CN": "高危"
+  },
+  "ui.common.critical": {
+    "en": "Critical",
+    "zh-CN": "严重"
+  },
+  "ui.common.info": {
+    "en": "Info",
+    "zh-CN": "提示"
+  },
+  "ui.common.warning": {
+    "en": "Warning",
+    "zh-CN": "注意"
+  },
+  "ui.common.error": {
+    "en": "Error",
+    "zh-CN": "错误"
+  },
+  "ui.common.parameters": {
+    "en": "Parameters",
+    "zh-CN": "参数设置"
+  },
+  "ui.common.test_arguments": {
+    "en": "Test arguments",
+    "zh-CN": "测试参数"
+  },
+  "ui.common.project_defaults": {
+    "en": "Defaults for this project",
+    "zh-CN": "默认参数"
+  },
+  "ui.common.json": {
+    "en": "JSON",
+    "zh-CN": "JSON"
+  },
+  "ui.common.shell": {
+    "en": "Shell",
+    "zh-CN": "扩展工具"
+  },
+  "ui.common.builtin": {
+    "en": "Built-in",
+    "zh-CN": "内置工具"
+  },
+  "ui.common.endpoint": {
+    "en": "Endpoints",
+    "zh-CN": "页面路径"
+  },
+  "ui.common.listen": {
+    "en": "Listening",
+    "zh-CN": "代理监听"
+  },
+  "ui.common.rules": {
+    "en": "Match & replace",
+    "zh-CN": "内容替换"
+  },
+  "ui.common.results": {
+    "en": "Results",
+    "zh-CN": "测试结果"
+  },
+  "ui.common.attacks": {
+    "en": "Attack",
+    "zh-CN": "批量测试"
+  },
+  "ui.common.payload": {
+    "en": "Payload",
+    "zh-CN": "测试值"
+  },
+  "ui.common.payloads": {
+    "en": "Payloads",
+    "zh-CN": "测试值"
+  },
+  "ui.common.extract": {
+    "en": "Extract",
+    "zh-CN": "提取内容"
+  },
+  "ui.common.note": {
+    "en": "Note",
+    "zh-CN": "备注"
+  },
+  "ui.common.match": {
+    "en": "Match",
+    "zh-CN": "匹配内容"
+  },
+  "ui.common.write": {
+    "en": "Write",
+    "zh-CN": "编辑"
+  },
+  "ui.common.preview": {
+    "en": "Preview",
+    "zh-CN": "预览"
+  },
+  "ui.common.fixed": {
+    "en": "Fixed",
+    "zh-CN": "已修复"
+  },
+  "ui.common.not_bug": {
+    "en": "Not a bug",
+    "zh-CN": "不是问题"
+  },
+  "ui.action.back_projects": {
+    "en": "Back to projects",
+    "zh-CN": "返回项目列表"
+  },
+  "ui.action.back_resources": {
+    "en": "Back to resources",
+    "zh-CN": "返回资源列表"
+  },
+  "ui.comparer.added": {
+    "en": "added",
+    "zh-CN": "新增"
+  },
+  "ui.comparer.removed": {
+    "en": "removed",
+    "zh-CN": "删除"
+  },
+  "ui.tools.configuration": {
+    "en": "Configuration",
+    "zh-CN": "工具配置"
+  },
+  "ui.action.back_tools": {
+    "en": "Back to tools",
+    "zh-CN": "返回列表"
+  },
+  "ui.action.export_report": {
+    "en": "Export report",
+    "zh-CN": "导出报告"
+  },
+  "ui.action.scan": {
+    "en": "Scan traffic",
+    "zh-CN": "检查流量"
+  },
+  "ui.action.clear_filter": {
+    "en": "Clear filter",
+    "zh-CN": "清除筛选"
+  },
+  "ui.action.more": {
+    "en": "More actions",
+    "zh-CN": "更多操作"
+  },
+  "ui.action.save_name": {
+    "en": "Save name",
+    "zh-CN": "保存名称"
+  },
+  "ui.action.create_project": {
+    "en": "Create project",
+    "zh-CN": "创建项目"
+  },
+  "ui.action.save_project": {
+    "en": "Save as project",
+    "zh-CN": "保存项目"
+  },
+  "ui.action.new_project": {
+    "en": "New project",
+    "zh-CN": "新建项目"
+  },
+  "ui.action.show_finder": {
+    "en": "Show in Finder",
+    "zh-CN": "打开文件夹"
+  },
+  "ui.action.add_rule": {
+    "en": "Add rule",
+    "zh-CN": "添加规则"
+  },
+  "ui.action.add_parameter": {
+    "en": "Add parameter",
+    "zh-CN": "添加参数"
+  },
+  "ui.action.add_tool": {
+    "en": "Add shell tool",
+    "zh-CN": "添加工具"
+  },
+  "ui.action.apply_limits": {
+    "en": "Apply limits",
+    "zh-CN": "应用限制"
+  },
+  "ui.action.reject": {
+    "en": "Reject",
+    "zh-CN": "拒绝"
+  },
+  "ui.action.allow": {
+    "en": "Allow",
+    "zh-CN": "允许"
+  },
+  "ui.action.deny": {
+    "en": "Deny",
+    "zh-CN": "禁止"
+  },
+  "ui.action.test": {
+    "en": "Run test",
+    "zh-CN": "运行测试"
+  },
+  "ui.action.enable_tool": {
+    "en": "Enable in project",
+    "zh-CN": "项目启用"
+  },
+  "ui.action.disable_tool": {
+    "en": "Disable in project",
+    "zh-CN": "项目停用"
+  },
+  "ui.action.delete_global": {
+    "en": "Delete globally",
+    "zh-CN": "全局删除"
+  },
+  "ui.action.replay": {
+    "en": "Replay",
+    "zh-CN": "重新发送"
+  },
+  "ui.action.select_all_lower": {
+    "en": "Select all",
+    "zh-CN": "全部选中"
+  },
+  "ui.action.add_payload": {
+    "en": "Add payload",
+    "zh-CN": "添加测试值"
+  },
+  "ui.label.shell_tools": {
+    "en": "Shell tools",
+    "zh-CN": "扩展工具"
+  },
+  "ui.label.builtin_tools": {
+    "en": "Built-in tools",
+    "zh-CN": "内置工具"
+  },
+  "ui.label.local_tool": {
+    "en": "Add a local tool",
+    "zh-CN": "添加工具"
+  },
+  "ui.label.when_use": {
+    "en": "When to use",
+    "zh-CN": "使用时机"
+  },
+  "ui.label.command": {
+    "en": "Shell command",
+    "zh-CN": "执行命令"
+  },
+  "ui.label.timeout_seconds": {
+    "en": "Timeout (seconds)",
+    "zh-CN": "超时秒数"
+  },
+  "ui.label.enabled_filter": {
+    "en": "Enabled only",
+    "zh-CN": "仅已启用"
+  },
+  "ui.label.errors_filter": {
+    "en": "Errors only",
+    "zh-CN": "仅看失败"
+  },
+  "ui.label.guardrails": {
+    "en": "Guardrails",
+    "zh-CN": "操作权限"
+  },
+  "ui.label.scope_required": {
+    "en": "Require in-scope targets",
+    "zh-CN": "限制范围"
+  },
+  "ui.label.send_requests": {
+    "en": "Send requests",
+    "zh-CN": "发送请求"
+  },
+  "ui.label.modify_workspace": {
+    "en": "Modify workspace",
+    "zh-CN": "修改数据"
+  },
+  "ui.label.control_proxy": {
+    "en": "Control proxy",
+    "zh-CN": "控制代理"
+  },
+  "ui.label.run_local": {
+    "en": "Run local tools",
+    "zh-CN": "运行工具"
+  },
+  "ui.label.manage_tools": {
+    "en": "Manage tools",
+    "zh-CN": "管理工具"
+  },
+  "ui.label.batch_limit": {
+    "en": "Batch limit",
+    "zh-CN": "单次数量"
+  },
+  "ui.label.rate_limit": {
+    "en": "Requests / minute",
+    "zh-CN": "每分次数"
+  },
+  "ui.label.connection": {
+    "en": "Connection",
+    "zh-CN": "连接设置"
+  },
+  "ui.label.await_approval": {
+    "en": "Awaiting approval",
+    "zh-CN": "等待确认"
+  },
+  "ui.label.full_json": {
+    "en": "Full JSON",
+    "zh-CN": "完整 JSON"
+  },
+  "ui.label.instructions": {
+    "en": "Instructions",
+    "zh-CN": "补充说明"
+  },
+  "ui.label.save_note": {
+    "en": "Save note",
+    "zh-CN": "保存说明"
+  },
+  "ui.label.agents": {
+    "en": "Agents",
+    "zh-CN": "已连助手"
+  },
+  "ui.label.never_opened": {
+    "en": "Never opened",
+    "zh-CN": "尚未打开"
+  },
+  "ui.label.temp_session": {
+    "en": "Temporary session",
+    "zh-CN": "临时项目"
+  },
+  "ui.label.untitled_project": {
+    "en": "Untitled project",
+    "zh-CN": "未命名"
+  },
+  "ui.label.top_hosts": {
+    "en": "Top hosts",
+    "zh-CN": "常用网站"
+  },
+  "ui.label.requests": {
+    "en": "Requests",
+    "zh-CN": "请求次数"
+  },
+  "ui.label.recent": {
+    "en": "Recent",
+    "zh-CN": "最近使用"
+  },
+  "ui.label.go_to": {
+    "en": "Go to",
+    "zh-CN": "打开页面"
+  },
+  "ui.label.repeater_tabs": {
+    "en": "Repeater tabs",
+    "zh-CN": "Repeater 标签"
+  },
+  "ui.label.theme": {
+    "en": "Theme",
+    "zh-CN": "显示模式"
+  },
+  "ui.label.scheme": {
+    "en": "Colour scheme",
+    "zh-CN": "配色模式"
+  },
+  "ui.label.window": {
+    "en": "Window",
+    "zh-CN": "窗口"
+  },
+  "ui.label.transparent": {
+    "en": "Show desktop through window",
+    "zh-CN": "透明背景"
+  },
+  "ui.label.interface_text": {
+    "en": "Interface text",
+    "zh-CN": "界面文字"
+  },
+  "ui.label.message_font": {
+    "en": "Message font",
+    "zh-CN": "内容字体"
+  },
+  "ui.label.family": {
+    "en": "Family",
+    "zh-CN": "字体"
+  },
+  "ui.label.sending": {
+    "en": "Sending",
+    "zh-CN": "发送设置"
+  },
+  "ui.label.verify_tls": {
+    "en": "Verify TLS certificates",
+    "zh-CN": "TLS 验证"
+  },
+  "ui.label.upstream": {
+    "en": "Upstream proxy",
+    "zh-CN": "转发代理"
+  },
+  "ui.label.timeout": {
+    "en": "Timeout",
+    "zh-CN": "等待时长"
+  },
+  "ui.label.content_length": {
+    "en": "Update Content-Length",
+    "zh-CN": "更新长度"
+  },
+  "ui.label.proxy_listener": {
+    "en": "Proxy listener",
+    "zh-CN": "Proxy 监听"
+  },
+  "ui.label.allow_lan": {
+    "en": "Allow LAN devices",
+    "zh-CN": "局域访问"
+  },
+  "ui.label.tls_passthrough": {
+    "en": "TLS pass-through",
+    "zh-CN": "TLS 直连"
+  },
+  "ui.label.listen_enabled": {
+    "en": "Enable listening",
+    "zh-CN": "开启监听"
+  },
+  "ui.label.root_cert": {
+    "en": "Root certificate",
+    "zh-CN": "代理证书"
+  },
+  "ui.label.root_name": {
+    "en": "Recon root",
+    "zh-CN": "软件证书"
+  },
+  "ui.label.regenerate_root": {
+    "en": "Regenerate root",
+    "zh-CN": "重新生成"
+  },
+  "ui.label.trust_help": {
+    "en": "How to trust it",
+    "zh-CN": "信任方法"
+  },
+  "ui.label.intercept_rules": {
+    "en": "What is held",
+    "zh-CN": "暂缓规则"
+  },
+  "ui.label.hold_requests": {
+    "en": "Hold HTTP requests",
+    "zh-CN": "暂缓请求"
+  },
+  "ui.label.hold_responses": {
+    "en": "Hold HTTP responses",
+    "zh-CN": "暂缓响应"
+  },
+  "ui.label.global_scope": {
+    "en": "In global scope",
+    "zh-CN": "遵循范围"
+  },
+  "ui.label.intercept_scope": {
+    "en": "Limit Intercept to project Scope",
+    "zh-CN": "仅限范围"
+  },
+  "ui.label.launch": {
+    "en": "On launch",
+    "zh-CN": "启动设置"
+  },
+  "ui.label.intercept_starts": {
+    "en": "Intercept starts",
+    "zh-CN": "启动暂缓"
+  },
+  "ui.label.in_scope": {
+    "en": "In scope",
+    "zh-CN": "范围内"
+  },
+  "ui.label.record_rules": {
+    "en": "What is recorded",
+    "zh-CN": "记录规则"
+  },
+  "ui.label.statuses": {
+    "en": "Statuses",
+    "zh-CN": "响应状态"
+  },
+  "ui.label.new_tabs": {
+    "en": "New tabs",
+    "zh-CN": "新建标签"
+  },
+  "ui.label.redirects": {
+    "en": "Follow redirects",
+    "zh-CN": "跟随跳转"
+  },
+  "ui.label.wrap_lines": {
+    "en": "Wrap long lines",
+    "zh-CN": "自动换行"
+  },
+  "ui.label.words": {
+    "en": "Words",
+    "zh-CN": "按词对比"
+  },
+  "ui.label.bytes": {
+    "en": "Bytes",
+    "zh-CN": "逐字对比"
+  },
+  "ui.label.list": {
+    "en": "List",
+    "zh-CN": "逐项输入"
+  },
+  "ui.label.grep": {
+    "en": "Grep responses",
+    "zh-CN": "查找响应"
+  },
+  "ui.label.outliers": {
+    "en": "length outlier",
+    "zh-CN": "长度异常"
+  },
+  "ui.label.message_state": {
+    "en": "Waiting for response",
+    "zh-CN": "等待响应"
+  },
+  "ui.label.no_response": {
+    "en": "No response",
+    "zh-CN": "没有响应"
+  },
+  "ui.label.not_restored": {
+    "en": "Response not restored",
+    "zh-CN": "响应未存"
+  },
+  "ui.label.no_response_yet": {
+    "en": "No response yet",
+    "zh-CN": "尚无响应"
+  },
+  "ui.label.no_body": {
+    "en": "No body",
+    "zh-CN": "没有正文"
+  },
+  "ui.hint.message_has_no_body": {
+    "en": "This message does not contain a body.",
+    "zh-CN": "此报文未包含正文。"
+  },
+  "ui.hint.response_not_recorded": {
+    "en": "No response has been recorded for this request.",
+    "zh-CN": "此请求尚无响应记录。"
+  },
+  "ui.label.output_to_input": {
+    "en": "Output → input",
+    "zh-CN": "用于输入"
+  },
+  "ui.label.copy_endpoint": {
+    "en": "Copy the endpoint",
+    "zh-CN": "复制地址"
+  },
+  "ui.label.copy_token": {
+    "en": "Copy the token",
+    "zh-CN": "复制 Token"
+  },
+  "ui.label.run_check_updates": {
+    "en": "Check for Updates",
+    "zh-CN": "检查更新"
+  },
+  "ui.label.no_findings": {
+    "en": "No findings yet",
+    "zh-CN": "暂无问题"
+  },
+  "ui.label.no_projects": {
+    "en": "No projects yet",
+    "zh-CN": "暂无项目"
+  },
+  "ui.label.no_project_matches": {
+    "en": "No projects match",
+    "zh-CN": "没有结果"
+  },
+  "ui.label.no_traffic": {
+    "en": "No traffic yet",
+    "zh-CN": "暂无流量"
+  },
+  "ui.label.no_sockets": {
+    "en": "No WebSockets yet",
+    "zh-CN": "暂无连接"
+  },
+  "ui.label.nothing_compare": {
+    "en": "Nothing to compare",
+    "zh-CN": "暂无内容"
+  },
+  "ui.label.pick_two": {
+    "en": "Pick two items to compare",
+    "zh-CN": "选择内容"
+  },
+  "ui.label.no_commands": {
+    "en": "No matching commands",
+    "zh-CN": "没有结果"
+  },
+  "ui.label.no_shortcuts": {
+    "en": "No matching shortcuts",
+    "zh-CN": "没有结果"
+  },
+  "ui.label.no_calls": {
+    "en": "No calls yet",
+    "zh-CN": "暂无调用"
+  },
+  "ui.action.start_server": {
+    "en": "Start server",
+    "zh-CN": "启动服务"
+  },
+  "ui.label.server_off": {
+    "en": "Server is off",
+    "zh-CN": "连接已关"
+  },
+  "ui.label.no_context": {
+    "en": "No shared requests",
+    "zh-CN": "暂无已分享请求"
+  },
+  "ui.label.no_findings_match": {
+    "en": "No findings match",
+    "zh-CN": "没有结果"
+  },
+  "ui.label.no_parameters": {
+    "en": "No parameters defined",
+    "zh-CN": "暂无参数"
+  },
+  "ui.label.no_results": {
+    "en": "No results",
+    "zh-CN": "没有结果"
+  },
+  "ui.label.nothing_sent": {
+    "en": "Nothing sent yet",
+    "zh-CN": "暂无请求"
+  },
+  "ui.label.proxy_empty": {
+    "en": "Nothing has come through the proxy yet",
+    "zh-CN": "暂无流量"
+  },
+  "ui.label.today": {
+    "en": "Today",
+    "zh-CN": "今天"
+  },
+  "ui.label.yesterday": {
+    "en": "Yesterday",
+    "zh-CN": "昨天"
+  },
+  "ui.label.colour_orange": {
+    "en": "Orange",
+    "zh-CN": "橙色"
+  },
+  "ui.label.colour_yellow": {
+    "en": "Yellow",
+    "zh-CN": "黄色"
+  },
+  "ui.label.colour_green": {
+    "en": "Green",
+    "zh-CN": "绿色"
+  },
+  "ui.label.colour_blue": {
+    "en": "Blue",
+    "zh-CN": "蓝色"
+  },
+  "ui.label.colour_purple": {
+    "en": "Purple",
+    "zh-CN": "紫色"
+  },
+  "ui.label.colour_pink": {
+    "en": "Pink",
+    "zh-CN": "粉色"
+  },
+  "ui.label.colour_grey": {
+    "en": "Grey",
+    "zh-CN": "灰色"
+  },
+  "ui.hint.findings_empty": {
+    "en": "Capture evidence from the Logger, or run a passive scan.",
+    "zh-CN": "从 Logger 取证，或检查流量。"
+  },
+  "ui.hint.no_project_traffic": {
+    "en": "No traffic recorded yet",
+    "zh-CN": "运行代理或发送请求后查看。"
+  },
+  "ui.hint.calls": {
+    "en": "Tool calls and their results appear here.",
+    "zh-CN": "工具调用和返回结果显示在这里。"
+  },
+  "ui.hint.not_listening": {
+    "en": "Not listening",
+    "zh-CN": "尚未连接"
+  },
+  "ui.hint.token_rotate": {
+    "en": "Replace the token; every configured client must update",
+    "zh-CN": "更换后，客户端需更新 Token。"
+  },
+  "ui.hint.whole_word": {
+    "en": "Whole words only",
+    "zh-CN": "只查找完整单词。"
+  },
+  "ui.hint.case": {
+    "en": "Match case",
+    "zh-CN": "区分字母大小写。"
+  },
+  "ui.hint.wrap": {
+    "en": "Wrap long lines",
+    "zh-CN": "自动换行，避免左右滚动。"
+  },
+  "ui.hint.unwrap": {
+    "en": "Stop wrapping long lines",
+    "zh-CN": "取消自动换行。"
+  },
+  "ui.hint.find_request": {
+    "en": "Find in request",
+    "zh-CN": "查找请求内容。"
+  },
+  "ui.hint.find_response": {
+    "en": "Find in response",
+    "zh-CN": "查找响应内容。"
+  },
+  "ui.hint.find_close": {
+    "en": "Close find",
+    "zh-CN": "关闭查找。"
+  },
+  "ui.hint.prev_match": {
+    "en": "Previous match",
+    "zh-CN": "查找上一处。"
+  },
+  "ui.hint.next_match": {
+    "en": "Next match",
+    "zh-CN": "查找下一处。"
+  },
+  "ui.hint.close_tab": {
+    "en": "Close tab",
+    "zh-CN": "关闭当前标签。"
+  },
+  "ui.hint.hide_sidebar": {
+    "en": "Hide sidebar",
+    "zh-CN": "隐藏侧栏。"
+  },
+  "ui.hint.show_sidebar": {
+    "en": "Show sidebar",
+    "zh-CN": "显示侧栏。"
+  },
+  "ui.hint.all_tabs": {
+    "en": "All tabs",
+    "zh-CN": "查看全部标签。"
+  },
+  "ui.hint.new_tab": {
+    "en": "New tab",
+    "zh-CN": "新建请求标签。"
+  },
+  "ui.hint.previous_request": {
+    "en": "Previous request",
+    "zh-CN": "查看上一请求。"
+  },
+  "ui.hint.next_request": {
+    "en": "Next request",
+    "zh-CN": "查看下一请求。"
+  },
+  "ui.hint.no_earlier": {
+    "en": "No earlier request in this tab",
+    "zh-CN": "已是最早的请求。"
+  },
+  "ui.hint.no_newer": {
+    "en": "Already at the newest request in this tab",
+    "zh-CN": "已是最新的请求。"
+  },
+  "ui.hint.stop_request": {
+    "en": "Stop this request",
+    "zh-CN": "停止当前请求。"
+  },
+  "ui.hint.send_request": {
+    "en": "Send this request",
+    "zh-CN": "发送当前请求。"
+  },
+  "ui.hint.resend": {
+    "en": "Send this request again",
+    "zh-CN": "重新发送当前请求。"
+  },
+  "ui.hint.no_response_fix": {
+    "en": "Fix the Request error, then send again.",
+    "zh-CN": "修改请求后重新发送。"
+  },
+  "ui.hint.no_response_start": {
+    "en": "Enter a target host and request to get started.",
+    "zh-CN": "填写目标和请求后发送。"
+  },
+  "ui.hint.response_omitted": {
+    "en": "It was too large to keep between launches.",
+    "zh-CN": "响应过大，未在退出时保存。"
+  },
+  "ui.hint.remove_host": {
+    "en": "Remove this host",
+    "zh-CN": "移除这个网站。"
+  },
+  "ui.hint.every_host": {
+    "en": "Every host",
+    "zh-CN": "所有网站"
+  },
+  "ui.hint.proxy_settings": {
+    "en": "Hold traffic that matches the rules in Settings",
+    "zh-CN": "暂缓符合设置规则的流量。"
+  },
+  "ui.hint.proxy_no_hold": {
+    "en": "Stop holding traffic that matches the rules in Settings",
+    "zh-CN": "恢复流量收发。"
+  },
+  "ui.hint.forward": {
+    "en": "Send this on as it now reads",
+    "zh-CN": "按当前内容继续收发。"
+  },
+  "ui.hint.proxy_empty": {
+    "en": "Point a browser at the listener and what it loads lands here.",
+    "zh-CN": "设置浏览器代理后查看流量。"
+  },
+  "ui.hint.log_empty": {
+    "en": "Every request this app sends lands here, whoever sent it.",
+    "zh-CN": "查看本软件发送的所有请求。"
+  },
+  "ui.hint.compare_empty": {
+    "en": "Right-click a request or response and choose Send to Comparer.",
+    "zh-CN": "右键内容，选择发送到 Comparer。"
+  },
+  "ui.hint.compare_two": {
+    "en": "Select exactly two rows above to line them up.",
+    "zh-CN": "选择两项，查看内容差异。"
+  },
+  "ui.hint.target_empty": {
+    "en": "Send requests or run the proxy, and the hosts and paths seen appear here.",
+    "zh-CN": "发送请求或开启代理后查看。"
+  },
+  "ui.hint.local_tool_add": {
+    "en": "Register a command once, then enable it and supply parameters for each project.",
+    "zh-CN": "添加命令，再按项目启用。"
+  },
+  "ui.hint.tool_scope": {
+    "en": "Registration and command apply globally. Default values apply only to this project.",
+    "zh-CN": "命令用于所有项目，默认值仅限本项目。"
+  },
+  "ui.hint.tool_execute": {
+    "en": "JSON arguments arrive on stdin. Runs in the project directory. Saving approves this command for this project; large output is truncated with a marker.",
+    "zh-CN": "项目内运行；保存即批准，大输出会截断。"
+  },
+  "ui.hint.tool_enable": {
+    "en": "Enable this tool in the project list before running a test.",
+    "zh-CN": "先在本项目启用，再运行测试。"
+  },
+  "ui.hint.tool_saved": {
+    "en": "Save and enable this tool in the project before testing",
+    "zh-CN": "先保存并启用，再运行测试。"
+  },
+  "ui.hint.param_form": {
+    "en": "Invalid or unknown parameters: correct the JSON before switching to the form",
+    "zh-CN": "先修正 JSON，再切换填写方式。"
+  },
+  "ui.hint.reset_blocked": {
+    "en": "Forward or drop held messages before restoring defaults",
+    "zh-CN": "先处理暂缓流量，再还原设置。"
+  },
+  "ui.hint.reset": {
+    "en": "Put this page back the way it shipped",
+    "zh-CN": "还原本页设置，不影响其他页面。"
+  },
+  "ui.hint.interface_font": {
+    "en": "Labels, tabs and toolbars",
+    "zh-CN": "调整菜单、标签和按钮的字号。"
+  },
+  "ui.hint.message_font": {
+    "en": "Both code panes",
+    "zh-CN": "调整请求和响应的字号。"
+  },
+  "ui.hint.upstream": {
+    "en": "Send everything through another proxy. Blank connects directly.",
+    "zh-CN": "经其他代理发送；留空时直连。"
+  },
+  "ui.hint.timeout": {
+    "en": "How long to wait for a response, in seconds, before giving up.",
+    "zh-CN": "超过这段时间（秒），停止等待。"
+  },
+  "ui.hint.allow_lan": {
+    "en": "Other devices on your network can use the proxy (0.0.0.0).",
+    "zh-CN": "让同一局域网的设备使用代理。"
+  },
+  "ui.hint.local_only": {
+    "en": "Only this machine can reach it (127.0.0.1).",
+    "zh-CN": "仅本机可使用代理。"
+  },
+  "ui.hint.lan_allowed": {
+    "en": "Any device on your network can reach it (0.0.0.0).",
+    "zh-CN": "局域网设备可使用代理。"
+  },
+  "ui.hint.root_created": {
+    "en": "Created the first time the proxy starts.",
+    "zh-CN": "首次开启代理时自动生成。"
+  },
+  "ui.hint.root_folder": {
+    "en": "Reveal the folder that holds the root and its key",
+    "zh-CN": "打开证书和密钥所在文件夹。"
+  },
+  "ui.hint.root_save": {
+    "en": "Write the root certificate to a file",
+    "zh-CN": "将证书保存为文件。"
+  },
+  "ui.hint.root_replace": {
+    "en": "Replace the root certificate and its key",
+    "zh-CN": "更换证书和密钥。"
+  },
+  "ui.hint.root_trust": {
+    "en": "Browsers trust HTTPS through the proxy only after you trust this root.",
+    "zh-CN": "信任此证书后，浏览器可访问 HTTPS。"
+  },
+  "ui.hint.root_steps": {
+    "en": "The three steps that make macOS trust the root",
+    "zh-CN": "按三步设置系统信任。"
+  },
+  "ui.hint.scope_intercept": {
+    "en": "Only hold traffic whose host matches the project Scope list.",
+    "zh-CN": "只暂缓项目范围内的流量。"
+  },
+  "ui.hint.host_intercept": {
+    "en": "Empty holds every host; example.com also covers its subdomains.",
+    "zh-CN": "留空暂缓全部；网站名包含子域名。"
+  },
+  "ui.hint.host_scope": {
+    "en": "example.com also covers its subdomains. Empty means everything is in scope.",
+    "zh-CN": "网站名包含子域名；留空表示全部。"
+  },
+  "ui.hint.rule_enable": {
+    "en": "Enable this rule",
+    "zh-CN": "启用这条替换规则。"
+  },
+  "ui.hint.rule_cycle": {
+    "en": "Cycle where this rule applies",
+    "zh-CN": "切换规则的修改位置。"
+  },
+  "ui.hint.rule_regex": {
+    "en": "Treat the match as a regular expression",
+    "zh-CN": "按正则表达式匹配内容。"
+  },
+  "ui.hint.rule_remove": {
+    "en": "Remove this rule",
+    "zh-CN": "移除这条替换规则。"
+  },
+  "ui.hint.record_status": {
+    "en": "Record this status class",
+    "zh-CN": "记录这类响应状态。"
+  },
+  "ui.hint.query": {
+    "en": "Must also match, in HTTPQL.",
+    "zh-CN": "还需符合 HTTPQL 条件。"
+  },
+  "ui.hint.record_hosts": {
+    "en": "Empty records every host; example.com also covers its subdomains.",
+    "zh-CN": "留空记录全部；网站名包含子域名。"
+  },
+  "ui.hint.record_statuses": {
+    "en": "Empty records every class. Failures have no status.",
+    "zh-CN": "留空记录全部；失败请求没有状态码。"
+  },
+  "ui.hint.query_syntax": {
+    "en": "HTTPQL fields and operators",
+    "zh-CN": "查看 HTTPQL 字段和写法。"
+  },
+  "ui.hint.follow_redirect": {
+    "en": "Up to ten hops, rewriting 301/302/303 to a bodyless GET. Open tabs keep their own setting.",
+    "zh-CN": "自动跳转，最多十次；已打开的标签保持原设置。"
+  },
+  "ui.hint.palette_search": {
+    "en": "Type a command or search…",
+    "zh-CN": "搜索功能或操作"
+  },
+  "ui.hint.project_filter": {
+    "en": "Filter projects",
+    "zh-CN": "搜索项目"
+  },
+  "ui.hint.project_name": {
+    "en": "Project name",
+    "zh-CN": "填写项目名称"
+  },
+  "ui.hint.shortcut_filter": {
+    "en": "Filter shortcuts",
+    "zh-CN": "搜索快捷操作"
+  },
+  "ui.hint.tool_filter": {
+    "en": "Search tools",
+    "zh-CN": "搜索工具或用途"
+  },
+  "ui.hint.result_filter": {
+    "en": "Find in output",
+    "zh-CN": "查找输出内容"
+  },
+  "ui.hint.arguments_filter": {
+    "en": "Search arguments or results",
+    "zh-CN": "搜索参数或结果"
+  },
+  "ui.hint.tool_name_filter": {
+    "en": "Filter tool name",
+    "zh-CN": "搜索工具名称"
+  },
+  "ui.hint.detail_filter": {
+    "en": "Find in call or packet",
+    "zh-CN": "查找当前内容"
+  },
+  "ui.hint.findings_filter": {
+    "en": "Search #ID, title, host, text",
+    "zh-CN": "搜索 #ID、标题、网站或正文"
+  },
+  "ui.hint.finding_description": {
+    "en": "What the issue is and why it matters",
+    "zh-CN": "说明问题和可能影响"
+  },
+  "ui.hint.decoder": {
+    "en": "Paste text, then apply a transform.",
+    "zh-CN": "粘贴内容，再选择转换方式。"
+  },
+  "ui.hint.name_description": {
+    "en": "Name · description",
+    "zh-CN": "参数名称和用途"
+  },
+  "ui.hint.grep": {
+    "en": "Flag text, comma-separated",
+    "zh-CN": "标记包含的文本，逗号分隔"
+  },
+  "ui.hint.extract": {
+    "en": "Extract with a regex",
+    "zh-CN": "用正则提取"
+  },
+  "ui.feedback.workspace_saved": {
+    "en": "Workspace saved",
+    "zh-CN": "工作已保存"
+  },
+  "ui.feedback.title_copied": {
+    "en": "Copied title",
+    "zh-CN": "标题已复制"
+  },
+  "ui.feedback.markdown_copied": {
+    "en": "Copied as Markdown",
+    "zh-CN": "报告已复制"
+  },
+  "ui.feedback.context_copied": {
+    "en": "Copied Agent context",
+    "zh-CN": "已复制 Agent 上下文"
+  },
+  "ui.feedback.request_copied": {
+    "en": "Copied request",
+    "zh-CN": "请求已复制"
+  },
+  "ui.feedback.response_copied": {
+    "en": "Copied response",
+    "zh-CN": "响应已复制"
+  },
+  "ui.feedback.output_copied": {
+    "en": "Copied output",
+    "zh-CN": "输出已复制"
+  },
+  "ui.feedback.endpoint_copied": {
+    "en": "Endpoint copied",
+    "zh-CN": "地址已复制"
+  },
+  "ui.feedback.token_copied": {
+    "en": "Token copied",
+    "zh-CN": "已复制 Token"
+  },
+  "ui.feedback.tool_saved_enabled": {
+    "en": "Tool saved · enabled in this project",
+    "zh-CN": "已保存，本项目已启用。"
+  },
+  "ui.feedback.tool_saved_disabled": {
+    "en": "Tool saved · disabled in this project",
+    "zh-CN": "已保存，本项目未启用。"
+  },
+  "ui.feedback.tool_draft": {
+    "en": "Unsaved changes · draft kept for recovery",
+    "zh-CN": "尚未保存，草稿已保留。"
+  },
+  "ui.feedback.tools_deleted": {
+    "en": "Tool deleted from the global registry",
+    "zh-CN": "工具已删除，所有项目均受影响。"
+  },
+  "ui.feedback.limits_saved": {
+    "en": "Agent limits saved",
+    "zh-CN": "次数限制已保存。"
+  },
+  "ui.feedback.wait_tool": {
+    "en": "Waiting for tool result…",
+    "zh-CN": "等待工具返回结果。"
+  },
+  "ui.feedback.no_passive_finding": {
+    "en": "Passive scan found nothing to add",
+    "zh-CN": "暂未发现新问题。"
+  },
+  "ui.feedback.evidence_added": {
+    "en": "Evidence attached",
+    "zh-CN": "证据已添加。"
+  },
+  "ui.feedback.finding_added": {
+    "en": "Added to Findings",
+    "zh-CN": "已添加到 Findings。"
+  },
+  "ui.feedback.row_required": {
+    "en": "Select a row first",
+    "zh-CN": "请先选择一条记录。"
+  },
+  "ui.feedback.draft_restored": {
+    "en": "Tool draft restored · MCP → Tools",
+    "zh-CN": "工具草稿已恢复。"
+  },
+  "ui.feedback.proxy_start_failed": {
+    "en": "The proxy did not start",
+    "zh-CN": "代理未能启动。"
+  },
+  "ui.feedback.name_required": {
+    "en": "name is required",
+    "zh-CN": "请填写工具名称。"
+  },
+  "ui.feedback.timeout_positive": {
+    "en": "Timeout: enter a positive number of seconds",
+    "zh-CN": "等待时长请填写正整数。"
+  },
+  "ui.feedback.whole_numbers": {
+    "en": "Enter whole numbers; 0 turns the limit off",
+    "zh-CN": "请填整数；0 表示不限制。"
+  },
+  "ui.feedback.invalid_percent": {
+    "en": "not valid percent-encoding",
+    "zh-CN": "网址编码格式不正确。"
+  },
+  "ui.feedback.invalid_base64": {
+    "en": "not valid Base64",
+    "zh-CN": "Base64 格式不正确。"
+  },
+  "ui.feedback.invalid_hex": {
+    "en": "not valid hex",
+    "zh-CN": "十六进制格式不正确。"
+  },
+  "ui.feedback.hex_pairs": {
+    "en": "hex needs an even number of digits",
+    "zh-CN": "十六进制内容需成对填写。"
+  },
+  "ui.feedback.not_utf8": {
+    "en": "decoded to bytes that are not UTF-8",
+    "zh-CN": "结果无法显示为文字。"
+  },
+  "ui.feedback.builtin_name": {
+    "en": "This name is already used by a built-in tool",
+    "zh-CN": "名称已被内置工具使用。"
+  },
+  "ui.feedback.name_taken": {
+    "en": "A tool with this name already exists",
+    "zh-CN": "工具名称已存在。"
+  },
+  "ui.dialog.link_open": {
+    "en": "Open this link?",
+    "zh-CN": "打开链接"
+  },
+  "ui.dialog.reset_proxy": {
+    "en": "Reset proxy settings?",
+    "zh-CN": "还原代理"
+  },
+  "ui.dialog.regenerate_cert": {
+    "en": "Regenerate the root certificate?",
+    "zh-CN": "更换证书"
+  },
+  "ui.dialog.rotate_token": {
+    "en": "Rotate the bearer token?",
+    "zh-CN": "更换 Token"
+  },
+  "ui.dialog.save_tool": {
+    "en": "Save tool changes?",
+    "zh-CN": "保存修改"
+  },
+  "ui.dialog.delete_tool": {
+    "en": "Delete tool globally?",
+    "zh-CN": "删除工具"
+  },
+  "ui.dialog.save_draft": {
+    "en": "Save your tool changes before continuing, or discard this draft.",
+    "zh-CN": "继续前保存修改，或放弃草稿。"
+  },
+  "ui.dialog.delete_project": {
+    "en": "Delete this project?",
+    "zh-CN": "删除项目"
+  },
+  "ui.dialog.trust_title": {
+    "en": "Trust the root on macOS",
+    "zh-CN": "在 macOS 上信任根证书"
+  },
+  "ui.hint.unsaved_project": {
+    "en": "Unsaved — not written to a project yet",
+    "zh-CN": "尚未保存为项目。"
+  },
+  "ui.hint.root_step_one": {
+    "en": "Save it, then open the file. Keychain Access adds it to your login keychain.",
+    "zh-CN": "保存并打开证书文件，钥匙串访问会将其加入登录钥匙串。"
+  },
+  "ui.hint.root_step_two": {
+    "en": "Find it in Keychain Access under Certificates and open it.",
+    "zh-CN": "在钥匙串的证书列表中打开它。"
+  },
+  "ui.hint.root_step_three": {
+    "en": "Open Trust and set “When using this certificate” to “Always Trust”.",
+    "zh-CN": "在信任选项中选择始终信任。"
+  },
+  "ui.label.language": {
+    "en": "Language",
+    "zh-CN": "语言"
+  },
+  "ui.label.english": {
+    "en": "English",
+    "zh-CN": "English"
+  },
+  "ui.status.open": {
+    "en": "Open",
+    "zh-CN": "待确认"
+  },
+  "ui.label.changed": {
+    "en": "Edited",
+    "zh-CN": "已修改"
+  },
+  "ui.label.duplicate": {
+    "en": "Duplicate",
+    "zh-CN": "复制项目"
+  },
+  "ui.label.where": {
+    "en": "Where",
+    "zh-CN": "修改位置"
+  },
+  "ui.label.replace": {
+    "en": "Replace",
+    "zh-CN": "替换内容"
+  },
+  "ui.label.new_finding": {
+    "en": "New finding",
+    "zh-CN": "新问题"
+  },
+  "ui.label.close_other_tabs": {
+    "en": "Close other tabs",
+    "zh-CN": "关闭其他"
+  },
+  "ui.label.save_response": {
+    "en": "Save response",
+    "zh-CN": "保存响应"
+  },
+  "ui.label.follow_redirect_once": {
+    "en": "Follow redirection",
+    "zh-CN": "继续跳转"
+  },
+  "ui.label.show_pretty": {
+    "en": "Show pretty",
+    "zh-CN": "显示 Pretty"
+  },
+  "ui.label.show_raw": {
+    "en": "Show raw",
+    "zh-CN": "显示 Raw"
+  },
+  "ui.label.show_headers": {
+    "en": "Show headers",
+    "zh-CN": "显示 Headers"
+  },
+  "ui.label.show_body": {
+    "en": "Show body",
+    "zh-CN": "显示 Body"
+  },
+  "ui.label.not_started": {
+    "en": "No results yet",
+    "zh-CN": "暂无结果"
+  },
+  "ui.label.history_tab_open": {
+    "en": "Go to Tab %{p0}",
+    "zh-CN": "打开标签 %{p0}"
+  },
+  "ui.label.socket_omitted": {
+    "en": "%{p0} earlier not kept",
+    "zh-CN": "此前 %{p0} 条未保留"
+  },
+  "ui.label.version": {
+    "en": "Version ",
+    "zh-CN": "版本"
+  },
+  "ui.label.palette_move": {
+    "en": "↑↓ Move",
+    "zh-CN": "↑↓ 选择"
+  },
+  "ui.label.palette_run": {
+    "en": "↵ Run",
+    "zh-CN": "↵ 执行"
+  },
+  "ui.label.palette_close": {
+    "en": "esc Close",
+    "zh-CN": "Esc 关闭"
+  },
+  "ui.label.archived_count": {
+    "en": "Archived %{archived}",
+    "zh-CN": "已归档 %{archived}"
+  },
+  "ui.label.scope_global": {
+    "en": "all projects (definition)",
+    "zh-CN": "所有项目"
+  },
+  "ui.label.scope_project": {
+    "en": "this project",
+    "zh-CN": "本项目"
+  },
+  "ui.label.approve_runs": {
+    "en": "enable & approve runs",
+    "zh-CN": "启用并批准运行"
+  },
+  "ui.label.new_tool": {
+    "en": " (new tool)",
+    "zh-CN": "新工具"
+  },
+  "ui.label.recent_minutes": {
+    "en": "%{p0}m ago",
+    "zh-CN": "%{p0} 分钟前"
+  },
+  "ui.label.recent_hours": {
+    "en": "%{p0}h ago",
+    "zh-CN": "%{p0} 小时前"
+  },
+  "ui.label.recent_days": {
+    "en": "%{p0}d ago",
+    "zh-CN": "%{p0} 天前"
+  },
+  "ui.label.recent_now": {
+    "en": "just now",
+    "zh-CN": "刚刚"
+  },
+  "ui.label.batch_usage": {
+    "en": "%{p0} sent this minute · 0 means unlimited",
+    "zh-CN": "本分钟 %{p0} 次；0 表示不限"
+  },
+  "ui.label.scope_summary": {
+    "en": "Scope: %{p0} · %{p1}: %{p2}",
+    "zh-CN": "Scope：%{p0} · %{p1}：%{p2}"
+  },
+  "ui.label.changes_summary": {
+    "en": "Changes: %{p0}",
+    "zh-CN": "改动：%{p0}"
+  },
+  "ui.label.tool_when": {
+    "en": "When to use: %{p0}",
+    "zh-CN": "使用时机：%{p0}"
+  },
+  "ui.label.tool_diff": {
+    "en": "Before:\n%{before}\nAfter:\n%{command}",
+    "zh-CN": "修改前：\n%{before}\n修改后：\n%{command}"
+  },
+  "ui.label.go_to_page": {
+    "en": "Go to %{p0}",
+    "zh-CN": "打开 %{p0}"
+  },
+  "ui.label.finding_number": {
+    "en": "Finding #%{id}",
+    "zh-CN": "问题 #%{id}"
+  },
+  "ui.label.evidence_count": {
+    "en": "Evidence %{p0}",
+    "zh-CN": "相关证据 %{p0}"
+  },
+  "ui.label.history_count": {
+    "en": "History %{p0}",
+    "zh-CN": "修改记录 %{p0}"
+  },
+  "ui.label.approval_source": {
+    "en": "Agent approval %{p0} · %{capability}",
+    "zh-CN": "助手确认 %{p0} · %{capability}"
+  },
+  "ui.label.test_tab": {
+    "en": "Repeater · tab %{p0}",
+    "zh-CN": "Repeater · 标签 %{p0}"
+  },
+  "ui.label.batch_task": {
+    "en": "Intruder · %{p0}",
+    "zh-CN": "Intruder · %{p0}"
+  },
+  "ui.label.proxy_held": {
+    "en": "Proxy · %{p0} held",
+    "zh-CN": "Proxy · %{p0} 条暂缓"
+  },
+  "ui.label.last_opened": {
+    "en": "Last opened %{lowered}",
+    "zh-CN": "上次打开 %{lowered}"
+  },
+  "ui.label.compare_selection": {
+    "en": "%{p0} — pick two to compare",
+    "zh-CN": "%{p0} · 选择两项对比"
+  },
+  "ui.label.request_label": {
+    "en": "Response · #%{p0}",
+    "zh-CN": "响应 · #%{p0}"
+  },
+  "ui.label.point_count": {
+    "en": "%{count} insertion point%{p0}",
+    "zh-CN": "%{count} 处测试位置"
+  },
+  "ui.label.matches_count": {
+    "en": "%{count} matches",
+    "zh-CN": "%{count} 处匹配"
+  },
+  "ui.label.matches_total": {
+    "en": "%{p0} matches",
+    "zh-CN": "%{p0} 处匹配"
+  },
+  "ui.label.not_saved_count": {
+    "en": "\n\n[%{p0} of %{p1} bytes kept]",
+    "zh-CN": "\n\n[已保留 %{p0}/%{p1} 字节]"
+  },
+  "ui.feedback.request_added": {
+    "en": "Sent to Repeater",
+    "zh-CN": "已发送到 Repeater。"
+  },
+  "ui.feedback.feedback_browser": {
+    "en": "Opening a feedback issue in your browser",
+    "zh-CN": "正在打开问题反馈页面。"
+  },
+  "ui.feedback.shared_context": {
+    "en": "Saved to MCP → Shared requests",
+    "zh-CN": "已保存，可在 MCP → 已分享请求查看"
+  },
+  "ui.feedback.tool_check_name": {
+    "en": "A built-in tool already uses this name",
+    "zh-CN": "名称已被内置工具使用。"
+  },
+  "ui.feedback.tool_unsaved": {
+    "en": "This tool has unsaved edits in Recon; save or discard the draft before retrying",
+    "zh-CN": "先保存或放弃工具草稿，再重试。"
+  },
+  "ui.feedback.builtin_locked": {
+    "en": "Built-in tools support enabled/disable only; their definitions cannot be edited",
+    "zh-CN": "内置工具只能启用或停用。"
+  },
+  "ui.feedback.tool_exists": {
+    "en": "This tool already exists; use update",
+    "zh-CN": "工具已存在，请使用更新。"
+  },
+  "ui.feedback.tool_missing": {
+    "en": "No tool has this name; use list to find tools or add to register one",
+    "zh-CN": "未找到工具，请查看列表或添加。"
+  },
+  "ui.feedback.stale_tool": {
+    "en": "Project or tool configuration changed while awaiting approval; list tools and retry",
+    "zh-CN": "项目或工具已变更，请查看列表后重试。"
+  },
+  "ui.feedback.draft_dir": {
+    "en": "Could not locate the tool draft directory",
+    "zh-CN": "未找到工具草稿文件夹。"
+  },
+  "ui.feedback.draft_big": {
+    "en": "Tool draft exceeds 4 MB; shorten the command or parameter values to keep recovery available",
+    "zh-CN": "草稿超过 4 MB，请缩短命令或参数。"
+  },
+  "ui.feedback.draft_read": {
+    "en": "Could not read tool draft",
+    "zh-CN": "无法读取工具草稿。"
+  },
+  "ui.feedback.no_target": {
+    "en": "No target until the request parses",
+    "zh-CN": "请先填写有效请求。"
+  },
+  "ui.hint.target_override": {
+    "en": "Target — sending somewhere other than the Host header",
+    "zh-CN": "请求将发送到指定目标。"
+  },
+  "ui.hint.target_edit": {
+    "en": "Target — click to edit",
+    "zh-CN": "点按修改发送目标。"
+  },
+  "ui.hint.request_target": {
+    "en": "Send where the request says",
+    "zh-CN": "使用请求中的目标地址。"
+  },
+  "ui.hint.mcp_on": {
+    "en": "MCP server listening; an agent can drive the tools",
+    "zh-CN": "连接已开启，助手可使用工具。"
+  },
+  "ui.hint.mcp_go": {
+    "en": "An agent can drive the tools from this machine — click to open MCP",
+    "zh-CN": "点按查看 MCP。"
+  },
+  "ui.hint.numeric_range": {
+    "en": "Numeric range capped at 20,000",
+    "zh-CN": "数字范围最多 20,000 项。"
+  },
+  "ui.hint.same_payload": {
+    "en": "Same payload at every insertion point",
+    "zh-CN": "所有测试位置使用同一测试值。"
+  },
+  "ui.hint.new_test": {
+    "en": "Send a request here from Repeater or history, then mark insertion points.",
+    "zh-CN": "先添加请求，再标出测试位置。"
+  },
+  "ui.hint.payload_lines": {
+    "en": "One payload per line",
+    "zh-CN": "每行一个 Payload"
+  },
+  "ui.hint.test_empty": {
+    "en": "Mark insertion points, add payloads, then press Start.",
+    "zh-CN": "标出位置、添加测试值后开始。"
+  },
+  "ui.hint.they_are_removed_from_the_log": {
+    "en": "They are removed from the log file as well. This cannot be undone.",
+    "zh-CN": "同时删除本地记录，无法恢复。"
+  },
+  "ui.hint.one_log_stands_behind": {
+    "en": "One log stands behind both histories and this clears all of it, including the %{p0} this view is not showing. They are removed from the log file as well. This cannot be undone.",
+    "zh-CN": "这会清空两个历史视图共用的全部日志，包括当前未显示的 %{p0}；同时删除本地日志文件中的记录，无法恢复。"
+  },
+  "ui.hint.everything_the_proxy_recorded": {
+    "en": "Everything the proxy recorded goes%{also}. What Repeater and agents sent stays in the Logger. This cannot be undone.",
+    "zh-CN": "删除 Proxy 记录%{also}；保留 Logger 中由 Repeater 和 Agent 发送的记录。此操作无法恢复。"
+  },
+  "ui.label.follow_system": {
+    "en": "System",
+    "zh-CN": "跟随系统"
+  },
+  "ui.label.url_encode": {
+    "en": "URL encode",
+    "zh-CN": "URL 编码"
+  },
+  "ui.label.url_decode": {
+    "en": "URL decode",
+    "zh-CN": "URL 解码"
+  },
+  "ui.label.base64_encode": {
+    "en": "Base64 encode",
+    "zh-CN": "Base64 编码"
+  },
+  "ui.label.base64_decode": {
+    "en": "Base64 decode",
+    "zh-CN": "Base64 解码"
+  },
+  "ui.label.html_encode": {
+    "en": "HTML encode",
+    "zh-CN": "HTML 编码"
+  },
+  "ui.label.html_decode": {
+    "en": "HTML decode",
+    "zh-CN": "HTML 解码"
+  },
+  "ui.label.hex_encode": {
+    "en": "Hex encode",
+    "zh-CN": "Hex 编码"
+  },
+  "ui.label.hex_decode": {
+    "en": "Hex decode",
+    "zh-CN": "Hex 解码"
+  },
+  "ui.feedback.scan_added": {
+    "en": "Passive scan added %{p0} finding%{p1}",
+    "zh-CN": "已发现 %{p0} 个问题。"
+  },
+  "ui.feedback.save_findings": {
+    "en": "Could not save Findings: %{error}",
+    "zh-CN": "无法保存 Findings：%{error}"
+  },
+  "ui.feedback.save_canaries": {
+    "en": "Could not save canaries: %{error}",
+    "zh-CN": "无法保存探针：%{error}"
+  },
+  "ui.feedback.report_written": {
+    "en": "Report written to %{p0}",
+    "zh-CN": "报告已保存至 %{p0}"
+  },
+  "ui.feedback.report_write_error": {
+    "en": "Could not write report: %{error}",
+    "zh-CN": "无法导出报告：%{error}"
+  },
+  "ui.feedback.proxy_address": {
+    "en": "Proxy isn’t listening on 127.0.0.1:%{port}",
+    "zh-CN": "Proxy 未在本机 %{port} 端口运行。"
+  },
+  "ui.label.command_count": {
+    "en": "%{all} commands",
+    "zh-CN": "%{all} 个操作"
+  },
+  "ui.label.command_matches": {
+    "en": "%{shown} of %{all}",
+    "zh-CN": "%{shown}/%{all} 个操作"
+  },
+  "ui.feedback.requests_added": {
+    "en": "Sent to Repeater · %{p0} requests",
+    "zh-CN": "已发送 %{p0} 条请求到 Repeater。"
+  },
+  "ui.feedback.evidence_attached": {
+    "en": "%{count} evidence attached",
+    "zh-CN": "已添加 %{count} 条证据。"
+  },
+  "ui.feedback.findings_requests": {
+    "en": "Added %{count} requests to Findings",
+    "zh-CN": "已添加 %{count} 条证据到 Findings。"
+  },
+  "ui.feedback.copy_failed": {
+    "en": "Copy %{what} failed: nothing could be converted",
+    "zh-CN": "无法复制 %{what}，请检查内容。"
+  },
+  "ui.feedback.copy_partial": {
+    "en": "Copied %{copied} of %{wanted} %{what} lines",
+    "zh-CN": "已复制 %{copied}/%{wanted} 条 %{what}。"
+  },
+  "ui.feedback.copy_lines": {
+    "en": "Copied %{copied} %{what} lines",
+    "zh-CN": "已复制 %{copied} 条 %{what}。"
+  },
+  "ui.feedback.parameter_error": {
+    "en": "Parameters: %{error}",
+    "zh-CN": "参数有误：%{error}"
+  },
+  "ui.feedback.project_parameter_error": {
+    "en": "Project parameters: %{error}",
+    "zh-CN": "项目参数有误：%{error}"
+  },
+  "ui.feedback.test_parameter_error": {
+    "en": "Test arguments: %{error}",
+    "zh-CN": "测试参数有误：%{error}"
+  },
+  "ui.label.selected_count": {
+    "en": "· %{p0} selected",
+    "zh-CN": "· 已选 %{p0} 项"
+  },
+  "ui.label.clear_count": {
+    "en": "Clear %{p0}?",
+    "zh-CN": "清空 %{p0}？"
+  },
+  "ui.label.clear_hidden": {
+    "en": ", including the %{p0} the filter is hiding",
+    "zh-CN": "，包括筛选器隐藏的 %{p0}"
+  },
+  "ui.feedback.about_open_error": {
+    "en": "About window did not open: %{error}",
+    "zh-CN": "无法打开关于软件：%{error}"
+  },
+  "ui.feedback.settings_open_error": {
+    "en": "Settings did not open: %{error}",
+    "zh-CN": "无法打开设置：%{error}"
+  },
+  "ui.feedback.new_version": {
+    "en": "Recon %{tag} is available — opening the download page",
+    "zh-CN": "新版本 %{tag} 可用，正在打开下载页。"
+  },
+  "ui.feedback.tool_draft_save_error": {
+    "en": "Could not save tool draft: %{e}",
+    "zh-CN": "无法保存工具草稿：%{e}"
+  },
+  "ui.feedback.tool_draft_restore_error": {
+    "en": "Could not restore tool draft: %{e}",
+    "zh-CN": "无法恢复工具草稿：%{e}"
+  },
+  "ui.hint.delete_global_tool": {
+    "en": "Delete %{name} from the global registry? Every project will lose access to this tool. To keep the registration, disable it only in this project instead.%{p0}",
+    "zh-CN": "删除 %{name} 后，所有项目将失去访问。%{p0}"
+  },
+  "ui.feedback.default_unknown": {
+    "en": "Unknown default parameter `%{name}`",
+    "zh-CN": "未知默认参数：%{name}"
+  },
+  "ui.feedback.default_type": {
+    "en": "Wrong type for default parameter `%{name}`",
+    "zh-CN": "默认参数类型有误：%{name}"
+  },
+  "ui.feedback.save_tool_error": {
+    "en": "Could not save tools: %{error}",
+    "zh-CN": "无法保存工具：%{error}"
+  },
+  "ui.feedback.save_project_tools_error": {
+    "en": "Could not save project tools: %{error}%{p0}",
+    "zh-CN": "无法保存项目工具：%{error}%{p0}"
+  },
+  "ui.feedback.restore_tools_error": {
+    "en": "; could not restore global tools: %{error}",
+    "zh-CN": "；无法恢复全局工具：%{error}"
+  },
+  "ui.label.try_another": {
+    "en": "%{error} — try another",
+    "zh-CN": "%{error}，请换一个。"
+  },
+  "ui.hint.target_override_host": {
+    "en": "Overrides the Host header: %{written_host}",
+    "zh-CN": "替代请求中的目标：%{written_host}"
+  },
+  "ui.hint.click_edit": {
+    "en": "%{text} · click to edit",
+    "zh-CN": "%{text} · 点按编辑"
+  },
+  "ui.hint.proxy_running": {
+    "en": "Proxy listening on %{status}",
+    "zh-CN": "Proxy 运行于 %{status}"
+  },
+  "ui.hint.proxy_holding": {
+    "en": "Proxy listening on %{status}, holding %{p0}",
+    "zh-CN": "Proxy 运行于 %{status}，暂缓 %{p0} 条"
+  },
+  "ui.hint.proxy_error": {
+    "en": "Proxy not running: %{status}",
+    "zh-CN": "Proxy 未运行：%{status}"
+  },
+  "ui.hint.settings_link": {
+    "en": "%{spoken} — click for Settings",
+    "zh-CN": "%{spoken} · 点按打开设置"
+  },
+  "ui.label.context_exchange": {
+    "en": "%{p0} exchange #%{p1}",
+    "zh-CN": "%{p0} 记录 #%{p1}"
+  },
+  "ui.label.context_draft": {
+    "en": "Repeater tab #%{p0} · current draft",
+    "zh-CN": "Repeater #%{p0} · 当前草稿"
+  },
+  "ui.label.context_capture": {
+    "en": "%{p0} · captured %{p1}",
+    "zh-CN": "%{p0} · 保存于 %{p1}"
+  },
+  "ui.hint.font_proportional": {
+    "en": "“%{typed}” is installed but not fixed pitch, so the panes are using %{p0}.",
+    "zh-CN": "%{typed} 非等宽字体，当前使用 %{p0}。"
+  },
+  "ui.hint.font_missing": {
+    "en": "“%{typed}” is not installed here, so the panes are using %{p0}. The name is kept — a config file is shared between machines.",
+    "zh-CN": "未安装 %{typed}，当前使用 %{p0}；保留设置。"
+  },
+  "ui.label.certificate_expiry": {
+    "en": "Expires %{p0} · SHA-256 %{p1}",
+    "zh-CN": "到期 %{p0} · SHA-256 %{p1}"
+  },
+  "ui.hint.browser_proxy_address": {
+    "en": "Point the browser's HTTP and HTTPS proxy at 127.0.0.1:%{port}.",
+    "zh-CN": "浏览器代理地址：127.0.0.1:%{port}"
+  },
+  "ui.feedback.query_error": {
+    "en": "%{p0} (character %{p1}) — the last query that parsed is still in force.",
+    "zh-CN": "第 %{p1} 字符有误：%{p0}；保留上次筛选。"
+  },
+  "ui.feedback.try_port": {
+    "en": "%{error} — try another port",
+    "zh-CN": "%{error}，请换一个端口。"
+  },
+  "ui.label.settings_default": {
+    "en": "%{label} is as it shipped",
+    "zh-CN": "%{label} 使用默认配置。"
+  },
+  "ui.label.settings_reset": {
+    "en": "%{label} only — other pages keep their settings",
+    "zh-CN": "仅恢复 %{label} 的默认配置。"
+  },
+  "ui.feedback.project_open_error": {
+    "en": "Could not open project: %{error}",
+    "zh-CN": "无法打开项目：%{error}"
+  },
+  "ui.feedback.project_create_error": {
+    "en": "Could not create project: %{error}",
+    "zh-CN": "无法创建项目：%{error}"
+  },
+  "ui.feedback.project_save_error": {
+    "en": "Could not save project: %{error}",
+    "zh-CN": "无法保存项目：%{error}"
+  },
+  "ui.feedback.project_duplicate_error": {
+    "en": "Could not duplicate project: %{error}",
+    "zh-CN": "无法复制项目：%{error}"
+  },
+  "ui.feedback.project_archive_error": {
+    "en": "Could not change project archive state: %{error}",
+    "zh-CN": "无法更改归档状态：%{error}"
+  },
+  "ui.feedback.project_rename_error": {
+    "en": "Could not rename project: %{error}",
+    "zh-CN": "无法重命名项目：%{error}"
+  },
+  "ui.feedback.project_delete_error": {
+    "en": "Could not delete project: %{error}",
+    "zh-CN": "无法删除项目：%{error}"
+  },
+  "ui.feedback.project_delete_named_error": {
+    "en": "Could not delete %{p0}: %{error}%{p1}",
+    "zh-CN": "无法删除 %{p0}：%{error}%{p1}"
+  },
+  "ui.feedback.project_index_error": {
+    "en": ". Could not restore the project index: %{e}",
+    "zh-CN": "；无法恢复项目列表：%{e}"
+  },
+  "ui.feedback.tabs_restore_error": {
+    "en": "Could not restore Repeater tabs: %{error}",
+    "zh-CN": "无法恢复 Repeater 标签：%{error}"
+  },
+  "ui.feedback.project_opened": {
+    "en": "Project opened · %{name}",
+    "zh-CN": "已打开项目：%{name}"
+  },
+  "ui.label.project_archived": {
+    "en": "%{sub} · archived",
+    "zh-CN": "%{sub} · 已归档"
+  },
+  "ui.label.request_count": {
+    "en": "%{p0} requests",
+    "zh-CN": "%{p0} 条请求"
+  },
+  "ui.feedback.file_saved": {
+    "en": "Saved to %{p0}",
+    "zh-CN": "已保存至 %{p0}"
+  },
+  "ui.feedback.file_save_error": {
+    "en": "Save failed: %{error}",
+    "zh-CN": "保存失败：%{error}"
+  },
+  "ui.feedback.curl_paste_error": {
+    "en": "Paste from curl failed: %{error}",
+    "zh-CN": "无法导入 curl：%{error}"
+  },
+  "ui.feedback.curl_copy_error": {
+    "en": "Copy as curl failed: %{error}",
+    "zh-CN": "无法复制 curl：%{error}"
+  },
+  "ui.feedback.request_added_named": {
+    "en": "Sent to Repeater · %{label}",
+    "zh-CN": "已发送到 Repeater：%{label}"
+  },
+  "ui.feedback.url_copy_error": {
+    "en": "Copy URL failed: %{error}",
+    "zh-CN": "无法复制地址：%{error}"
+  },
+  "ui.feedback.host_exists": {
+    "en": "%{host} is already in scope",
+    "zh-CN": "%{host} 已在测试范围中。"
+  },
+  "ui.feedback.host_added": {
+    "en": "Added %{host} to scope",
+    "zh-CN": "已将 %{host} 加入测试范围。"
+  },
+  "ui.feedback.not_sent_reason": {
+    "en": "Not sent — %{reason}",
+    "zh-CN": "尚未发送：%{reason}"
+  },
+  "ui.feedback.port_in_use": {
+    "en": "Port %{port} is in use",
+    "zh-CN": "端口 %{port} 已被占用。"
+  },
+  "ui.feedback.port_unavailable": {
+    "en": "Port %{port} is not available: %{error}",
+    "zh-CN": "端口 %{port} 无法使用：%{error}"
+  },
+  "ui.feedback.comparer_added": {
+    "en": "Sent to Comparer · %{origin}",
+    "zh-CN": "已发送到 Comparer：%{origin}"
+  },
+  "ui.hint.url_encoding": {
+    "en": "Escape text for a URL or form.",
+    "zh-CN": "转换为地址或表单可用的文字。"
+  },
+  "ui.hint.base64_encoding": {
+    "en": "Convert text to or from Base64.",
+    "zh-CN": "文字与 Base64 之间转换。"
+  },
+  "ui.hint.html_encoding": {
+    "en": "Escape text for HTML.",
+    "zh-CN": "转换为网页可用的文字。"
+  },
+  "ui.hint.hex_encoding": {
+    "en": "Convert text to or from hexadecimal.",
+    "zh-CN": "文字与十六进制之间转换。"
+  },
+  "ui.label.group_read": {
+    "en": "Read & compare",
+    "zh-CN": "查看对比"
+  },
+  "ui.label.group_encode": {
+    "en": "Encode & format",
+    "zh-CN": "内容转换"
+  },
+  "ui.label.group_proxy": {
+    "en": "Proxy, intercept & WebSocket",
+    "zh-CN": "代理连接"
+  },
+  "ui.label.group_findings": {
+    "en": "Findings & scan",
+    "zh-CN": "问题检查"
+  },
+  "ui.label.group_canary": {
+    "en": "Canary",
+    "zh-CN": "回连探针"
+  },
+  "ui.label.group_projects": {
+    "en": "Projects & status",
+    "zh-CN": "项目状态"
+  },
+  "ui.label.change_tool": {
+    "en": "%{p0} tool “%{name}”",
+    "zh-CN": "%{p0}工具“%{name}”"
+  },
+  "ui.label.new_registration": {
+    "en": "(new tool)",
+    "zh-CN": "新工具"
+  },
+  "ui.label.register": {
+    "en": "Register",
+    "zh-CN": "添加"
+  },
+  "ui.label.required": {
+    "en": "required",
+    "zh-CN": "必填"
+  },
+  "ui.label.disabled_lower": {
+    "en": "disabled",
+    "zh-CN": "已停用"
+  },
+  "ui.label.field_description": {
+    "en": "description",
+    "zh-CN": "功能说明"
+  },
+  "ui.label.field_usage": {
+    "en": "usage",
+    "zh-CN": "使用时机"
+  },
+  "ui.label.field_command": {
+    "en": "command",
+    "zh-CN": "运行命令"
+  },
+  "ui.label.field_parameters": {
+    "en": "parameters",
+    "zh-CN": "输入参数"
+  },
+  "ui.label.field_timeout": {
+    "en": "timeout",
+    "zh-CN": "等待时长"
+  },
+  "ui.label.field_defaults": {
+    "en": "defaults",
+    "zh-CN": "默认参数"
+  },
+  "ui.label.field_availability": {
+    "en": "availability",
+    "zh-CN": "启用状态"
+  },
+  "ui.hint.reset_proxy_port": {
+    "en": "Turns the proxy off if it's running and puts the port back to %{port}. The root certificate is left where it is.",
+    "zh-CN": "关闭代理并还原端口 %{port}；保留证书。"
+  },
+  "ui.label.temporary": {
+    "en": "Temporary",
+    "zh-CN": "临时项目"
+  },
+  "ui.hint.size_range": {
+    "en": "%{what}, %{min}–%{max} pt",
+    "zh-CN": "%{min}–%{max} pt"
+  },
+  "ui.hint.line_range": {
+    "en": "%{span} — %{line} px per line.",
+    "zh-CN": "%{span}；%{line} px/行"
+  },
+  "ui.extra.delete_finding": {
+    "en": "Delete finding",
+    "zh-CN": "删除问题"
+  },
+  "ui.extra.close_connection": {
+    "en": "Close the connection without answering it",
+    "zh-CN": "关闭连接，不返回响应。"
+  },
+  "ui.extra.enable": {
+    "en": "Enable",
+    "zh-CN": "开启"
+  },
+  "ui.extra.dismiss": {
+    "en": "Dismiss",
+    "zh-CN": "关闭"
+  },
+  "ui.extra.turn_on": {
+    "en": "Turn on",
+    "zh-CN": "开启"
+  },
+  "ui.extra.proxy_start": {
+    "en": "Start the proxy listener",
+    "zh-CN": "开启本机代理。"
+  },
+  "ui.extra.intercept_settings": {
+    "en": "Open Intercept settings",
+    "zh-CN": "打开暂缓收发设置。"
+  },
+  "ui.extra.find_message": {
+    "en": "Find in message",
+    "zh-CN": "查找消息"
+  },
+  "ui.extra.request_arrow": {
+    "en": "→ Request",
+    "zh-CN": "→ 请求"
+  },
+  "ui.extra.response_arrow": {
+    "en": "← Response",
+    "zh-CN": "← 响应"
+  },
+  "ui.extra.intercept_off": {
+    "en": "Intercept is off",
+    "zh-CN": "暂缓关闭"
+  },
+  "ui.extra.intercept_off_help": {
+    "en": "Turn Intercept on to hold traffic here before it is sent.",
+    "zh-CN": "开启暂缓，即可在发送前修改请求。"
+  },
+  "ui.extra.no_hold_rules": {
+    "en": "Nothing is set to be held",
+    "zh-CN": "未设规则"
+  },
+  "ui.extra.no_hold_help": {
+    "en": "Turn on Hold requests or Hold responses in Settings › Intercept.",
+    "zh-CN": "在暂缓收发设置中开启请求或响应。"
+  },
+  "ui.extra.waiting_traffic": {
+    "en": "Waiting for traffic",
+    "zh-CN": "等待请求"
+  },
+  "ui.extra.waiting_help": {
+    "en": "Send something through the browser.",
+    "zh-CN": "在浏览器打开页面，即可查看请求。"
+  },
+  "ui.extra.socket_empty_help": {
+    "en": "Connections upgraded through the proxy appear here with every message sent each way.",
+    "zh-CN": "经代理建立的连接与消息显示在此。"
+  },
+  "ui.extra.proxy_nothing_held": {
+    "en": "Nothing is being held",
+    "zh-CN": "暂无暂缓消息。"
+  },
+  "ui.extra.proxy_gone": {
+    "en": "That connection had already gone",
+    "zh-CN": "连接已结束。"
+  },
+  "ui.extra.proxy_some_gone": {
+    "en": "Some connections had already gone",
+    "zh-CN": "部分连接已结束。"
+  },
+  "ui.extra.proxy_request_added": {
+    "en": "Sent to Repeater · the message stays held",
+    "zh-CN": "已发送到 Repeater，消息仍暂缓。"
+  },
+  "ui.extra.proxy_intercept_source": {
+    "en": "Proxy · intercept",
+    "zh-CN": "Proxy · 暂缓收发"
+  },
+  "ui.extra.copied_curl": {
+    "en": "Copied as curl",
+    "zh-CN": "已复制 curl。"
+  },
+  "ui.extra.copied_url": {
+    "en": "Copied URL",
+    "zh-CN": "地址已复制。"
+  },
+  "ui.extra.proxy_settings_busy": {
+    "en": "Forward or drop held messages before changing proxy settings",
+    "zh-CN": "先放行或丢弃暂缓消息，再修改设置。"
+  },
+  "ui.extra.reset_defaults": {
+    "en": "Reset to defaults",
+    "zh-CN": "已恢复默认配置。"
+  },
+  "ui.extra.root_missing": {
+    "en": "The root has not been created yet — switch the proxy on once",
+    "zh-CN": "首次开启代理时会自动创建证书。"
+  },
+  "ui.extra.root_missing_long": {
+    "en": "There is no root certificate yet — switch the proxy on once and it will be created.",
+    "zh-CN": "首次开启代理时会自动创建证书。"
+  },
+  "ui.extra.root_busy": {
+    "en": "Forward or drop held messages before regenerating the root",
+    "zh-CN": "先放行或丢弃暂缓消息，再更换证书。"
+  },
+  "ui.extra.root_dir_missing": {
+    "en": "No place to keep the root",
+    "zh-CN": "未找到证书保存位置。"
+  },
+  "ui.extra.root_new": {
+    "en": "New root — trust it again",
+    "zh-CN": "已更换证书，请重新信任。"
+  },
+  "ui.extra.proxy_off": {
+    "en": "Proxy off",
+    "zh-CN": "Proxy 已关闭。"
+  },
+  "ui.extra.intercept_on": {
+    "en": "Intercept on",
+    "zh-CN": "暂缓开启。"
+  },
+  "ui.extra.intercept_off_feedback": {
+    "en": "Intercept off",
+    "zh-CN": "暂缓关闭。"
+  },
+  "ui.extra.send_request_help": {
+    "en": "Press ⌘↵ to send this request.",
+    "zh-CN": "按 ⌘↵ 发送请求。"
+  },
+  "ui.extra.no_filter_rows": {
+    "en": "No row matches the filter",
+    "zh-CN": "暂无匹配"
+  },
+  "ui.extra.no_filter_help": {
+    "en": "Emptying the filter shows every exchange again.",
+    "zh-CN": "清除筛选，即可查看全部记录。"
+  },
+  "ui.extra.filter_scope": {
+    "en": "Show only in-scope traffic",
+    "zh-CN": "仅显示测试范围内的请求。"
+  },
+  "ui.extra.export_har": {
+    "en": "Export HAR",
+    "zh-CN": "导出记录"
+  },
+  "ui.extra.close_exchange": {
+    "en": "Close this exchange",
+    "zh-CN": "关闭详情"
+  },
+  "ui.extra.exchange_gone": {
+    "en": "This exchange has gone",
+    "zh-CN": "记录已移除"
+  },
+  "ui.extra.exchange_gone_help": {
+    "en": "The log window rolled past it while it was open.",
+    "zh-CN": "记录已超出保留数量，无法再查看。"
+  },
+  "ui.extra.request_failed": {
+    "en": "Request failed",
+    "zh-CN": "请求失败"
+  },
+  "ui.extra.examples": {
+    "en": "Examples",
+    "zh-CN": "写法示例"
+  },
+  "ui.extra.fields": {
+    "en": "Fields",
+    "zh-CN": "筛选字段"
+  },
+  "ui.extra.operators": {
+    "en": "Operators",
+    "zh-CN": "筛选条件"
+  },
+  "ui.extra.recent_tabs_empty": {
+    "en": "No recently closed tab",
+    "zh-CN": "暂无可恢复的标签。"
+  },
+  "ui.extra.update_action": {
+    "en": "Update",
+    "zh-CN": "更新"
+  },
+  "ui.extra.cyan": {
+    "en": "Cyan",
+    "zh-CN": "青色"
+  },
+  "ui.extra.tab_name": {
+    "en": "Tab name",
+    "zh-CN": "标签名称"
+  },
+  "ui.extra.history_directory": {
+    "en": "Could not locate the history directory",
+    "zh-CN": "未找到请求记录文件夹。"
+  },
+  "ui.extra.response_truncated": {
+    "en": "Response truncated at 5 MiB",
+    "zh-CN": "响应仅保留前 5 MiB。"
+  },
+  "ui.extra.protocol_fallback": {
+    "en": "Sent as HTTP/1.1: the server did not accept HTTP/2",
+    "zh-CN": "服务端不支持 HTTP/2，已降级。"
+  },
+  "ui.extra.evidence_removed": {
+    "en": "Evidence removed",
+    "zh-CN": "证据已移除。"
+  },
+  "ui.extra.evidence_source": {
+    "en": "Findings · evidence",
+    "zh-CN": "Findings · 证据"
+  },
+  "ui.extra.no_evidence": {
+    "en": "No evidence",
+    "zh-CN": "暂无证据"
+  },
+  "ui.extra.remove_evidence": {
+    "en": "Remove evidence",
+    "zh-CN": "移除证据"
+  },
+  "ui.extra.changed": {
+    "en": "Changed",
+    "zh-CN": "已修改"
+  },
+  "ui.extra.prompt": {
+    "en": "Prompt",
+    "zh-CN": "连接说明"
+  },
+  "ui.extra.context_full": {
+    "en": "Agent context holds at most 100 snapshots; remove an item first",
+    "zh-CN": "上下文最多 100 份，请先移除一项。"
+  },
+  "ui.extra.save_failed": {
+    "en": "Save failed",
+    "zh-CN": "保存失败"
+  },
+  "ui.extra.project_not_created": {
+    "en": "Current workspace could not be saved; project was not created",
+    "zh-CN": "保存失败，项目尚未创建。"
+  },
+  "ui.extra.project_directory": {
+    "en": "Could not locate the project directory",
+    "zh-CN": "未找到项目文件夹。"
+  },
+  "ui.extra.untitled": {
+    "en": "Untitled",
+    "zh-CN": "未命名"
+  },
+  "ui.extra.one_request": {
+    "en": "1 request",
+    "zh-CN": "1 条请求"
+  },
+  "ui.extra.opened_now": {
+    "en": "Last opened now",
+    "zh-CN": "刚刚打开"
+  },
+  "ui.extra.format_error": {
+    "en": "Body is not JSON or XML",
+    "zh-CN": "正文须为 JSON 或 XML。"
+  },
+  "ui.extra.no_response_save": {
+    "en": "No response to save",
+    "zh-CN": "暂无可保存的响应。"
+  },
+  "ui.extra.no_response_copy": {
+    "en": "No response to copy",
+    "zh-CN": "暂无可复制的响应。"
+  },
+  "ui.extra.copied_response_body": {
+    "en": "Copied response body",
+    "zh-CN": "响应正文已复制。"
+  },
+  "ui.extra.clipboard_no_curl": {
+    "en": "The clipboard has no curl command",
+    "zh-CN": "剪贴板中没有 curl 命令。"
+  },
+  "ui.extra.clipboard_curl_start": {
+    "en": "The clipboard does not start with `curl`",
+    "zh-CN": "请复制完整的 curl 命令。"
+  },
+  "ui.extra.curl_opened": {
+    "en": "Opened the curl command as a request",
+    "zh-CN": "已导入 curl 请求。"
+  },
+  "ui.extra.transform_failed": {
+    "en": "Could not transform the selected text",
+    "zh-CN": "无法转换所选文字，请检查编码格式。"
+  },
+  "ui.extra.invalid_request": {
+    "en": "Invalid request",
+    "zh-CN": "无效请求"
+  },
+  "ui.extra.select_text": {
+    "en": "Select some text first",
+    "zh-CN": "请先选择文字。"
+  },
+  "ui.extra.not_redirect": {
+    "en": "This response is not a redirect",
+    "zh-CN": "当前响应没有跳转地址。"
+  },
+  "ui.extra.redirect_error": {
+    "en": "Could not follow this redirect",
+    "zh-CN": "无法继续跳转，请检查地址。"
+  },
+  "ui.extra.cancelled": {
+    "en": "Cancelled",
+    "zh-CN": "已取消。"
+  },
+  "ui.extra.already_sending": {
+    "en": "Already sending",
+    "zh-CN": "正在发送，请稍候。"
+  },
+  "ui.extra.target_required": {
+    "en": "Enter a target host before sending",
+    "zh-CN": "请先填写目标地址。"
+  },
+  "ui.extra.not_recording": {
+    "en": "Sending, but not recording: the capture filter in Settings ▸ Logger declined this request, so no Logger row will appear.",
+    "zh-CN": "请求已发送，因筛选设置未保留记录。"
+  },
+  "ui.extra.no_token": {
+    "en": "Could not generate a token",
+    "zh-CN": "无法生成 Token。"
+  },
+  "ui.extra.new_token": {
+    "en": "New token — update your client",
+    "zh-CN": "已更换 Token，请更新 MCP 配置。"
+  },
+  "ui.extra.request_line_error": {
+    "en": "The first line is not a request line, so there is nowhere to put a header. Fix it and try again.",
+    "zh-CN": "请先填写有效请求行，再添加头部信息。"
+  },
+  "ui.extra.method_changed": {
+    "en": "Method changed; the non-form body was kept unchanged",
+    "zh-CN": "已更改请求方法，保留原正文。"
+  },
+  "ui.extra.json_error": {
+    "en": "Body is not JSON",
+    "zh-CN": "请填写有效 JSON 正文。"
+  },
+  "ui.extra.copied_arguments": {
+    "en": "Copied arguments",
+    "zh-CN": "参数已复制。"
+  },
+  "ui.extra.copied_result": {
+    "en": "Copied result",
+    "zh-CN": "结果已复制。"
+  },
+  "ui.extra.archive": {
+    "en": "Archive",
+    "zh-CN": "归档"
+  },
+  "ui.extra.unarchive": {
+    "en": "Unarchive",
+    "zh-CN": "取消归档"
+  },
+  "ui.extra.proxy_running": {
+    "en": "Proxy on — %{status}",
+    "zh-CN": "Proxy 已开启：%{status}"
+  },
+  "ui.extra.proxy_start_error": {
+    "en": "The proxy did not start: %{error}",
+    "zh-CN": "代理未启动：%{error}"
+  },
+  "ui.extra.root_generate_error": {
+    "en": "Could not regenerate the root: %{error}",
+    "zh-CN": "无法更换证书：%{error}"
+  },
+  "ui.extra.root_saved": {
+    "en": "Saved %{p0} — install it, then trust it for SSL",
+    "zh-CN": "已保存 %{p0}，请安装并信任证书。"
+  },
+  "ui.extra.proxy_running_value": {
+    "en": "Proxy on — %{p0}",
+    "zh-CN": "Proxy 已开启：%{p0}"
+  },
+  "ui.extra.har_exported": {
+    "en": "Exported HAR to %{p0}",
+    "zh-CN": "请求记录已保存至 %{p0}"
+  },
+  "ui.extra.har_save_error": {
+    "en": "Could not write HAR: %{error}",
+    "zh-CN": "无法导出记录：%{error}"
+  },
+  "ui.extra.filter_position": {
+    "en": "%{p0} of %{p1}",
+    "zh-CN": "%{p0}/%{p1}"
+  },
+  "ui.extra.column_value": {
+    "en": "Column %{column}: %{p0}",
+    "zh-CN": "%{column} 列：%{p0}"
+  },
+  "ui.extra.settings_save_error": {
+    "en": "Could not save app settings: %{error}",
+    "zh-CN": "无法保存软件配置：%{error}"
+  },
+  "ui.extra.project_settings_save_error": {
+    "en": "Could not save project settings: %{error}",
+    "zh-CN": "无法保存项目配置：%{error}"
+  },
+  "ui.extra.tabs_save_error": {
+    "en": "Could not save Repeater tabs: %{error}",
+    "zh-CN": "无法保存 Repeater 标签：%{error}"
+  },
+  "ui.extra.history_save_error": {
+    "en": "Could not save history: %{error}",
+    "zh-CN": "无法保存请求记录：%{error}"
+  },
+  "ui.extra.workspace_save_error": {
+    "en": "Workspace not saved · File → Save workspace to retry\n%{error}\nChanges remain in this window. Check disk space and folder permissions before retrying.",
+    "zh-CN": "尚未保存，请检查磁盘后重试：%{error}"
+  },
+  "ui.extra.item_count": {
+    "en": "%{p0} item%{p1}",
+    "zh-CN": "%{p0} 条记录"
+  },
+  "ui.extra.request_error": {
+    "en": "Request error\n\n%{error}",
+    "zh-CN": "请求有误：%{error}"
+  },
+  "ui.extra.target_error": {
+    "en": "Target error\n\n%{error}",
+    "zh-CN": "目标有误：%{error}"
+  },
+  "ui.extra.settings_failure": {
+    "en": "%{what}: %{error}",
+    "zh-CN": "%{what}：%{error}"
+  },
+  "ui.extra.project_copy": {
+    "en": "%{p0} copy",
+    "zh-CN": "%{p0} 副本"
+  },
+  "ui.extra.param_text": {
+    "en": "text",
+    "zh-CN": "文字"
+  },
+  "ui.extra.param_integer": {
+    "en": "integer",
+    "zh-CN": "整数"
+  },
+  "ui.extra.param_boolean": {
+    "en": "boolean",
+    "zh-CN": "开关"
+  },
+  "ui.extra.current": {
+    "en": "current",
+    "zh-CN": "当前"
+  },
+  "ui.title.edit_tool": {
+    "en": "Edit tool",
+    "zh-CN": "编辑工具"
+  },
+  "ui.feedback.new_tool_hint": {
+    "en": "Enter the tool details, then save.",
+    "zh-CN": "填写工具信息后保存。"
+  },
+  "ui.dashboard.pending_findings": {
+    "en": "Pending findings",
+    "zh-CN": "待处理问题"
+  },
+  "ui.dashboard.all_findings": {
+    "en": "All findings",
+    "zh-CN": "查看全部"
+  },
+  "ui.dashboard.recent_work": {
+    "en": "Recent work",
+    "zh-CN": "最近工作"
+  },
+  "ui.dashboard.running": {
+    "en": "Running",
+    "zh-CN": "正在运行"
+  },
+  "ui.dashboard.no_findings": {
+    "en": "No findings yet. Add evidence from Logger.",
+    "zh-CN": "暂无问题，可从 Logger 添加证据。"
+  },
+  "ui.dashboard.no_pending": {
+    "en": "All findings are resolved or dismissed.",
+    "zh-CN": "暂无待处理问题。"
+  },
+  "ui.dashboard.no_recent": {
+    "en": "Debug a request or connect an Agent to get started.",
+    "zh-CN": "调试请求或连接 Agent。"
+  },
+  "ui.dashboard.open_proxy": {
+    "en": "Open Proxy",
+    "zh-CN": "打开 Proxy"
+  },
+  "ui.dashboard.connect_agent": {
+    "en": "Connect Agent",
+    "zh-CN": "连接 Agent"
+  },
+  "ui.dashboard.scope_all": {
+    "en": "All hosts",
+    "zh-CN": "全部网站"
+  },
+  "ui.dashboard.scope_count": {
+    "en": "Rules: %{count}",
+    "zh-CN": "%{count} 条规则"
+  },
+  "ui.dashboard.enabled": {
+    "en": "Enabled",
+    "zh-CN": "已开启"
+  },
+  "ui.dashboard.disabled": {
+    "en": "Disabled",
+    "zh-CN": "已关闭"
+  },
+  "ui.dashboard.agent_running": {
+    "en": "Running Agent calls: %{count}",
+    "zh-CN": "%{count} 个 Agent 调用运行中"
+  },
+  "ui.dashboard.events_errors": {
+    "en": "Event log · Errors: %{count}",
+    "zh-CN": "运行记录 · %{count} 个错误"
+  },
+  "ui.dashboard.tool_running": {
+    "en": "Tool test running",
+    "zh-CN": "工具测试运行中"
+  },
+  "ui.hint.root_steps_windows": {
+    "en": "The three steps that make Windows trust the root",
+    "zh-CN": "Windows 证书信任步骤"
+  },
+  "ui.dialog.trust_title_windows": {
+    "en": "Trust the root on Windows",
+    "zh-CN": "在 Windows 信任证书"
+  },
+  "ui.hint.root_windows_open": {
+    "en": "Open the saved certificate and choose Install Certificate.",
+    "zh-CN": "打开证书，选择安装证书。"
+  },
+  "ui.hint.root_windows_store": {
+    "en": "Choose Current User, then place it in Trusted Root Certification Authorities.",
+    "zh-CN": "为当前用户安装到受信任根证书。"
+  },
+  "ui.hint.root_windows_finish": {
+    "en": "Finish the wizard and restart the browser. Firefox may need a separate import.",
+    "zh-CN": "重启浏览器；Firefox 需单独导入。"
+  },
+  "ui.hint.app_platform_summary": {
+    "en": "HTTP interception and traffic analysis",
+    "zh-CN": "HTTP 拦截与流量分析"
+  },
+  "ui.hint.tool_shell_windows": {
+    "en": "PowerShell · JSON input on stdin",
+    "zh-CN": "PowerShell · 从 stdin 读取 JSON"
+  },
+  "ui.hint.tool_shell_unix": {
+    "en": "/bin/sh · JSON input on stdin",
+    "zh-CN": "/bin/sh · 从 stdin 读取 JSON"
+  },
+  "ui.action.show_explorer": {
+    "en": "Show in Explorer",
+    "zh-CN": "打开文件夹"
+  },
+  "ui.tools.view_test": {
+    "en": "View test",
+    "zh-CN": "查看测试"
+  },
+  "ui.tools.stop_test": {
+    "en": "Stop test",
+    "zh-CN": "停止测试"
+  },
+  "ui.tools.test_running": {
+    "en": "Running",
+    "zh-CN": "运行中"
+  },
+  "ui.tools.test_stopping": {
+    "en": "Stopping",
+    "zh-CN": "停止中"
+  },
+  "ui.tools.test_cancelled": {
+    "en": "Cancelled",
+    "zh-CN": "已停止"
+  },
+  "ui.tools.test_failed": {
+    "en": "Failed",
+    "zh-CN": "失败"
+  },
+  "ui.tools.test_completed": {
+    "en": "Completed",
+    "zh-CN": "已完成"
+  },
+  "ui.tools.test_summary": {
+    "en": "%{name} · %{project} · %{state}",
+    "zh-CN": "%{name} · %{project} · %{state}"
+  },
+  "ui.tools.previous_project": {
+    "en": "Previous project",
+    "zh-CN": "其他项目"
+  },
+  "ui.reliability.scope_empty": {
+    "en": "No traffic in Scope",
+    "zh-CN": "Scope 内暂无记录"
+  },
+  "ui.reliability.scope_help": {
+    "en": "Turn off In scope to see the other records.",
+    "zh-CN": "关闭 In scope 可查看其他记录。"
+  },
+  "ui.reliability.filters_empty": {
+    "en": "No records match these filters",
+    "zh-CN": "没有符合筛选条件的记录"
+  },
+  "ui.reliability.filters_help": {
+    "en": "Clear the query and turn off In scope to see every record.",
+    "zh-CN": "清空查询并关闭 In scope 可查看全部记录。"
+  },
+  "ui.reliability.show_all": {
+    "en": "Show all records",
+    "zh-CN": "显示全部"
+  },
+  "ui.reliability.request_cancelled": {
+    "en": "Request cancelled",
+    "zh-CN": "请求已取消"
+  },
+  "ui.reliability.cancelled_help": {
+    "en": "Stopped before a response arrived.",
+    "zh-CN": "已停止，尚未收到响应。"
+  },
+  "ui.reliability.context_restored": {
+    "en": "Context restored",
+    "zh-CN": "Context 已恢复"
+  },
+  "ui.reliability.context_removed": {
+    "en": "Context removed",
+    "zh-CN": "Context 已删除"
+  },
+  "ui.reliability.undo_delete": {
+    "en": "Undo delete",
+    "zh-CN": "撤销删除"
+  },
+  "ui.reliability.findings_unavailable": {
+    "en": "Findings unavailable",
+    "zh-CN": "Findings 无法读取"
+  },
+  "ui.reliability.findings_kept": {
+    "en": "The original file has been kept. Check the save error for details.",
+    "zh-CN": "已保留原文件，可查看保存错误详情。"
+  },
+  "ui.reliability.reload": {
+    "en": "Reload",
+    "zh-CN": "重新加载"
+  },
+  "ui.reliability.retry_save": {
+    "en": "Retry save",
+    "zh-CN": "重试保存"
+  },
+  "ui.reliability.workspace_unsaved": {
+    "en": "Workspace not saved",
+    "zh-CN": "工作区尚未保存"
+  },
+  "ui.reliability.response_previous": {
+    "en": "Request changed · response is from the previous send",
+    "zh-CN": "请求已修改 · 此为上次响应"
+  },
+  "ui.reliability.response_legacy": {
+    "en": "Restored response · sent request is unavailable",
+    "zh-CN": "已恢复响应 · 缺少原发送请求"
+  },
+  "ui.reliability.open_sent": {
+    "en": "Open sent request",
+    "zh-CN": "打开原请求"
+  },
+  "ui.findings.record_info": {
+    "en": "Record info",
+    "zh-CN": "记录信息"
+  },
+  "ui.findings.code_summary": {
+    "en": "%{language} · %{lines} lines",
+    "zh-CN": "%{language} · %{lines} 行"
+  },
+  "ui.hosts.input_hint": {
+    "en": "Separate hosts with spaces or commas; wildcards such as *.example.com are supported.",
+    "zh-CN": "用空格或逗号分隔，支持 *.example.com"
+  },
+  "ui.resources.nav": {
+    "en": "Resources",
+    "zh-CN": "Resources"
+  },
+  "ui.resources.guides": {
+    "en": "Instructions",
+    "zh-CN": "操作说明"
+  },
+  "ui.resources.variables": {
+    "en": "Variables",
+    "zh-CN": "请求变量"
+  },
+  "ui.resources.credentials": {
+    "en": "Secrets",
+    "zh-CN": "密码与密钥"
+  },
+  "ui.resources.available": {
+    "en": "Available",
+    "zh-CN": "可用"
+  },
+  "ui.resources.expired": {
+    "en": "Expired",
+    "zh-CN": "已过期"
+  },
+  "ui.resources.needs_input": {
+    "en": "Needs input",
+    "zh-CN": "待补充"
+  },
+  "ui.resources.add_hint": {
+    "en": "Add guides, variables or credentials for all projects.",
+    "zh-CN": "添加可供所有项目使用的指南、变量或凭据。"
+  },
+  "ui.resources.empty_title": {
+    "en": "No resources yet",
+    "zh-CN": "暂无资料"
+  },
+  "ui.resources.new": {
+    "en": "New resource",
+    "zh-CN": "新增资料"
+  },
+  "ui.resources.edit": {
+    "en": "Edit resource",
+    "zh-CN": "编辑资料"
+  },
+  "ui.resources.usage": {
+    "en": "Usage",
+    "zh-CN": "用途"
+  },
+  "ui.resources.content": {
+    "en": "Content",
+    "zh-CN": "正文"
+  },
+  "ui.resources.valid_for": {
+    "en": "Valid for (minutes)",
+    "zh-CN": "有效时长（分钟）"
+  },
+  "ui.resources.copy_reference": {
+    "en": "Copy reference",
+    "zh-CN": "复制引用"
+  },
+  "ui.resources.empty_detail": {
+    "en": "Reuse guides, variables and credentials across projects. Agents discover them through MCP.",
+    "zh-CN": "跨项目复用指南、变量和凭据，Agent 可通过 MCP 发现这些资料。"
+  },
+  "ui.resources.saved": {
+    "en": "Saved",
+    "zh-CN": "已保存"
+  },
+  "ui.resources.copied": {
+    "en": "Copied reference",
+    "zh-CN": "引用已复制"
+  },
+  "ui.resources.unsaved_title": {
+    "en": "Save resource changes?",
+    "zh-CN": "保存资料修改？"
+  },
+  "ui.resources.unsaved_hint": {
+    "en": "Keep your changes or discard them before leaving",
+    "zh-CN": "离开前保存或放弃修改"
+  },
+  "ui.resources.delete_title": {
+    "en": "Delete resource?",
+    "zh-CN": "删除资料？"
+  },
+  "ui.resources.recovered": {
+    "en": "Recovered unsaved resource",
+    "zh-CN": "已恢复未保存的资料"
+  },
+  "ui.resources.expiry_error": {
+    "en": "Enter 1–525600 minutes or leave blank",
+    "zh-CN": "输入 1–525600 分钟，或留空"
+  },
+  "ui.resources.name_error": {
+    "en": "Use letters, numbers, dots, underscores or hyphens for resource names",
+    "zh-CN": "名称支持字母、数字、点、下划线和短横线"
+  },
+  "ui.resources.duplicate_error": {
+    "en": "A resource with this name already exists",
+    "zh-CN": "资料名称已存在"
+  },
+  "ui.findings.search": {
+    "en": "Search findings",
+    "zh-CN": "搜索发现"
+  },
+  "ui.resources.search": {
+    "en": "Search resources",
+    "zh-CN": "搜索资料"
+  },
+  "ui.resources.usage_hint": {
+    "en": "When should an agent use this?",
+    "zh-CN": "Agent 应在什么情况下使用？"
+  },
+  "ui.resources.deleted": {
+    "en": "Deleted resource",
+    "zh-CN": "已删除资料"
+  },
+  "ui.hint.filter_requests": {
+    "en": "Filter requests",
+    "zh-CN": "筛选请求"
+  },
+  "ui.findings.all_severities": {
+    "en": "All severities",
+    "zh-CN": "全部级别"
+  },
+  "ui.findings.severity_count": {
+    "en": "%{count} severities",
+    "zh-CN": "%{count} 个级别"
+  },
+  "ui.update.check": {
+    "en": "Check for updates",
+    "zh-CN": "检查更新"
+  },
+  "ui.update.download": {
+    "en": "Download update",
+    "zh-CN": "下载更新"
+  },
+  "ui.update.restart": {
+    "en": "Restart to update",
+    "zh-CN": "重启更新"
+  },
+  "ui.update.downloading": {
+    "en": "Downloading update",
+    "zh-CN": "正在下载"
+  },
+  "ui.update.verifying": {
+    "en": "Verifying update",
+    "zh-CN": "正在校验"
+  },
+  "ui.update.installing": {
+    "en": "Preparing to restart",
+    "zh-CN": "准备重启"
+  },
+  "ui.update.checking": {
+    "en": "Checking for updates",
+    "zh-CN": "正在检查"
+  },
+  "ui.update.retry": {
+    "en": "Try again",
+    "zh-CN": "重试"
+  },
+  "ui.update.prompt": {
+    "en": "Check for a newer version of Recon.",
+    "zh-CN": "检查 Recon 是否有新版本。"
+  },
+  "ui.update.current": {
+    "en": "Recon is up to date.",
+    "zh-CN": "已是最新版本。"
+  },
+  "ui.update.available": {
+    "en": "Recon %{version} is available.",
+    "zh-CN": "发现新版本 %{version}。"
+  },
+  "ui.update.progress": {
+    "en": "%{received} / %{total} MB",
+    "zh-CN": "%{received} / %{total} MB"
+  },
+  "ui.update.ready": {
+    "en": "Update ready. Your work will be saved before restart.",
+    "zh-CN": "下载完成，重启前会保存工作。"
+  },
+  "ui.update.failure": {
+    "en": "Couldn’t update. %{error}",
+    "zh-CN": "更新未完成。%{error}"
+  },
+  "ui.update.save_failed": {
+    "en": "Couldn’t save your work. Recon will stay open. Retry saving before updating.",
+    "zh-CN": "工作保存失败，请保存后再更新。"
+  },
+  "ui.update.version": {
+    "en": "Version %{version}",
+    "zh-CN": "版本 %{version}"
+  },
+  "ui.update.restart_note": {
+    "en": "Restart disconnects the proxy and unfinished requests.",
+    "zh-CN": "重启会断开代理与未完成的请求。"
+  },
+  "ui.update.error.download_incomplete": {
+    "en": "The update download is incomplete.",
+    "zh-CN": "下载未完成。"
+  },
+  "ui.update.error.checksum_mismatch": {
+    "en": "The update checksum does not match. Download it again.",
+    "zh-CN": "校验不符，请重新下载。"
+  },
+  "ui.update.error.development": {
+    "en": "Development builds cannot replace an installed app. Use a packaged release.",
+    "zh-CN": "开发版无法替换应用，请安装发行版。"
+  },
+  "ui.update.error.read_only": {
+    "en": "Recon's installation folder is read-only. Move the app to a writable folder and try again.",
+    "zh-CN": "安装位置只读，请移到可写位置后重试。"
+  },
+  "ui.update.error.platform": {
+    "en": "Automatic updates are not available on this platform.",
+    "zh-CN": "此平台暂不支持自动更新。"
+  },
+  "ui.update.error.no_package": {
+    "en": "This release has no update package for your platform.",
+    "zh-CN": "此版本暂缺对应平台安装包。"
+  },
+  "ui.update.error.invalid_version": {
+    "en": "The release version is invalid.",
+    "zh-CN": "版本信息无效，请稍后重试。"
+  },
+  "ui.update.error.invalid_release": {
+    "en": "GitHub returned an unreadable release.",
+    "zh-CN": "无法读取发布信息，请稍后重试。"
+  },
+  "ui.update.error.invalid_checksum": {
+    "en": "The update checksum is invalid.",
+    "zh-CN": "安装包校验信息无效。"
+  },
+  "ui.update.error.missing_checksum": {
+    "en": "The release has no package checksum. Try again after it is published.",
+    "zh-CN": "安装包校验信息尚未发布，请稍后重试。"
+  },
+  "ui.update.error.mismatched_app": {
+    "en": "The downloaded app does not match the release.",
+    "zh-CN": "下载的应用与发布版本不符。"
+  },
+  "ui.update.error.signature": {
+    "en": "The downloaded app's signature is invalid.",
+    "zh-CN": "应用签名无效，请重新下载。"
+  },
+  "ui.update.error.processor": {
+    "en": "This update does not support your Mac's processor.",
+    "zh-CN": "此版本不支持这台 Mac 的处理器。"
+  },
+  "ui.update.error.move_app": {
+    "en": "Move Recon.app to Applications before updating.",
+    "zh-CN": "请将 Recon.app 移到应用程序后更新。"
+  },
+  "ui.update.error.interrupted": {
+    "en": "Update check was interrupted.",
+    "zh-CN": "检查已中断，请重试。"
+  },
+  "ui.workspace.switch_project": {
+    "en": "Switch project",
+    "zh-CN": "切换项目"
+  },
+  "ui.projects.host_count": {
+    "en": "Host count",
+    "zh-CN": "网站数"
+  },
+  "ui.resources.all_types": {
+    "en": "All types",
+    "zh-CN": "全部类型"
+  },
+  "ui.resources.all_states": {
+    "en": "All states",
+    "zh-CN": "全部状态"
+  },
+  "ui.resources.no_expiry": {
+    "en": "No expiry",
+    "zh-CN": "长期有效"
+  },
+  "ui.resources.five_minutes": {
+    "en": "5 minutes",
+    "zh-CN": "5 分钟"
+  },
+  "ui.resources.fifteen_minutes": {
+    "en": "15 minutes",
+    "zh-CN": "15 分钟"
+  },
+  "ui.resources.one_hour": {
+    "en": "1 hour",
+    "zh-CN": "1 小时"
+  },
+  "ui.resources.one_day": {
+    "en": "1 day",
+    "zh-CN": "1 天"
+  },
+  "ui.resources.custom_duration": {
+    "en": "Custom duration",
+    "zh-CN": "自定义"
+  },
+  "ui.resources.validity": {
+    "en": "Validity",
+    "zh-CN": "有效期"
+  },
+  "ui.resources.no_match": {
+    "en": "No matching resources",
+    "zh-CN": "没有匹配的资料"
+  },
+  "ui.resources.clear_filters": {
+    "en": "Clear filters",
+    "zh-CN": "清除筛选"
+  },
+  "ui.resources.expires": {
+    "en": "Expires",
+    "zh-CN": "到期时间"
+  },
+  "ui.resources.unsaved": {
+    "en": "Unsaved changes",
+    "zh-CN": "尚未保存"
+  },
+  "ui.resources.fill_in": {
+    "en": "Fill in",
+    "zh-CN": "填写资料"
+  },
+  "ui.resources.duplicate_name": {
+    "en": "A resource with this name already exists",
+    "zh-CN": "此名称已被使用"
+  },
+  "ui.time.today": {
+    "en": "Today",
+    "zh-CN": "今天"
+  },
+  "ui.time.yesterday": {
+    "en": "Yesterday",
+    "zh-CN": "昨天"
+  },
+  "ui.time.never_opened": {
+    "en": "Never opened",
+    "zh-CN": "尚未打开"
+  },
+  "ui.time.opened_now": {
+    "en": "Last opened now",
+    "zh-CN": "当前项目"
+  },
+  "ui.mcp.builtin_summary": {
+    "en": "Built-in tools %{count}",
+    "zh-CN": "内置工具 %{count}"
+  },
+  "ui.context.clipboard_read": {
+    "en": "Read each with get_agent_context: summary first, then part=\"request\" or \"response\" as needed.",
+    "zh-CN": "用 get_agent_context 逐条读取：先读摘要，需要时再读 part=\"request\" 或 \"response\"。"
+  },
+  "ui.context.clipboard_intro": {
+    "en": "Recon HTTP snapshots · %{project}",
+    "zh-CN": "Recon HTTP 快照 · %{project}"
+  },
+  "ui.context.temporary_reference": {
+    "en": "Temporary project: references are valid only while it stays open.",
+    "zh-CN": "临时项目：引用仅在项目打开期间有效。"
+  },
+  "ui.context.copy_ready": {
+    "en": "Agent reference copied",
+    "zh-CN": "已复制 Agent 引用"
+  },
+  "ui.context.copy_full": {
+    "en": "Copy complete HTTP context",
+    "zh-CN": "复制完整 HTTP 上下文"
+  },
+  "ui.evidence.no_request": {
+    "en": "No request provided",
+    "zh-CN": "未提供请求"
+  },
+  "ui.evidence.no_response": {
+    "en": "No response provided",
+    "zh-CN": "未提供响应"
+  },
+  "ui.evidence.text": {
+    "en": "Text",
+    "zh-CN": "文本"
+  },
+  "ui.evidence.missing_part": {
+    "en": "This evidence does not include this part.",
+    "zh-CN": "此证据未包含这部分内容。"
+  },
+  "ui.evidence.add_hint": {
+    "en": "Attach recorded traffic or submit evidence through MCP.",
+    "zh-CN": "可添加流量记录或通过 MCP 提交证据。"
+  },
+  "ui.evidence.recorded": {
+    "en": "Saved evidence",
+    "zh-CN": "已保存证据"
+  },
+  "ui.evidence.changed": {
+    "en": "Content changed",
+    "zh-CN": "内容已变更"
+  },
+  "ui.evidence.source": {
+    "en": "Source",
+    "zh-CN": "来源"
+  },
+  "ui.evidence.saved_at": {
+    "en": "Saved at",
+    "zh-CN": "保存时间"
+  },
+  "ui.evidence.hash": {
+    "en": "SHA-256",
+    "zh-CN": "SHA-256"
+  },
+  "ui.evidence.integrity": {
+    "en": "Integrity",
+    "zh-CN": "完整性"
+  },
+  "ui.evidence.integrity_hint": {
+    "en": "The hash checks saved content, not whether the finding is verified.",
+    "zh-CN": "哈希用于核对内容，不代表漏洞已验证。"
+  },
+  "ui.mcp.no_matches": {
+    "en": "No matching calls",
+    "zh-CN": "没有匹配的调用"
+  },
+  "ui.mcp.no_matches_detail": {
+    "en": "Adjust the search or clear filters.",
+    "zh-CN": "调整搜索或清除筛选。"
+  },
+  "ui.mcp.completed_no_resend": {
+    "en": "Action completed. Do not resend.",
+    "zh-CN": "操作已完成，请勿重发。"
+  },
+  "ui.mcp.content_range": {
+    "en": "Exchange #%{id} · %{part} · %{offset}–%{end} / %{total} B %{remaining}",
+    "zh-CN": "交互 #%{id} · %{part} · %{offset}–%{end} / %{total} B %{remaining}"
+  },
+  "ui.mcp.more_content": {
+    "en": "· More content available",
+    "zh-CN": "· 还有未返回的内容"
+  },
+  "ui.mcp.part_not_returned": {
+    "en": "This tool call did not return this part.",
+    "zh-CN": "本次调用未返回这部分内容。"
+  },
+  "ui.layout.reset": {
+    "en": "Reset layout",
+    "zh-CN": "恢复默认比例"
+  },
+  "ui.target.view_logger": {
+    "en": "View in Logger",
+    "zh-CN": "在 Logger 中查看"
+  },
+  "ui.target.exchange_unavailable": {
+    "en": "Exchange unavailable",
+    "zh-CN": "请求记录不可用"
+  },
+  "ui.target.select_endpoint_hint": {
+    "en": "Select an endpoint to view its recorded requests.",
+    "zh-CN": "选择端点，查看已记录的请求。"
+  },
+  "ui.target.close_details": {
+    "en": "Close details",
+    "zh-CN": "关闭详情"
+  },
+  "ui.tools.input_schema": {
+    "en": "Input schema (JSON)",
+    "zh-CN": "参数定义（JSON）"
+  },
+  "ui.tools.required_parameter": {
+    "en": "Required",
+    "zh-CN": "必填"
+  },
+  "ui.finding.copy_id": {
+    "en": "Copy Finding ID",
+    "zh-CN": "复制 Finding ID"
+  },
+  "ui.finding.copied_id": {
+    "en": "Copied Finding ID",
+    "zh-CN": "已复制 Finding ID"
+  },
+  "ui.hint.socket_filter": {
+    "en": "Filter by URL, content or #connection ID",
+    "zh-CN": "按 URL、内容或 #连接 ID 筛选"
+  },
+  "ui.nav.websocket_connections": {
+    "en": "Connections",
+    "zh-CN": "连接记录"
+  },
+  "ui.label.websocket_to_server": {
+    "en": "→ To server",
+    "zh-CN": "→ 发往服务端"
+  },
+  "ui.label.websocket_to_client": {
+    "en": "← To client",
+    "zh-CN": "← 发往客户端"
+  },
+  "ui.context.link_resources_empty": {
+    "en": "Link resources",
+    "zh-CN": "关联资料"
+  },
+  "ui.context.add_instructions": {
+    "en": "Add instructions",
+    "zh-CN": "添加说明"
+  },
+  "ui.resources.search_names": {
+    "en": "Search names or usage",
+    "zh-CN": "搜索名称或用途"
+  },
+  "ui.action.filter": {
+    "en": "Filter",
+    "zh-CN": "筛选"
+  },
+  "ui.resources.copy_value": {
+    "en": "Copy value",
+    "zh-CN": "复制值"
+  },
+  "ui.resources.show_secret": {
+    "en": "Show secret",
+    "zh-CN": "显示密码或密钥"
+  },
+  "ui.resources.hide_secret": {
+    "en": "Hide secret",
+    "zh-CN": "隐藏密码或密钥"
+  },
+  "ui.resources.toggle_secret_visibility": {
+    "en": "Show or hide secret",
+    "zh-CN": "显示或隐藏密码及密钥"
+  },
+  "ui.menu.copy_all": {
+    "en": "Copy all",
+    "zh-CN": "复制全文"
+  },
+  "ui.resources.agent_copied": {
+    "en": "Copied Agent instructions",
+    "zh-CN": "已复制 Agent 读取指令"
+  },
+  "ui.context.note_saved": {
+    "en": "Saved note",
+    "zh-CN": "已保存说明"
+  },
+  "ui.resources.select": {
+    "en": "Select a resource",
+    "zh-CN": "选择一条资料"
+  },
+  "ui.resources.select_hint": {
+    "en": "View its content, edit it or copy instructions for an Agent",
+    "zh-CN": "查看内容、编辑或复制给 Agent"
+  },
+  "ui.resources.filtered_draft": {
+    "en": "This draft is outside the current filters. Save or cancel to continue browsing.",
+    "zh-CN": "当前草稿不在筛选结果中。保存或取消编辑后继续浏览。"
+  },
+  "ui.nav.capture": {
+    "en": "Capture",
+    "zh-CN": "捕获"
+  },
+  "ui.common.manage_projects": {
+    "en": "Manage projects",
+    "zh-CN": "管理项目"
+  },
+  "ui.nav.group_attack": {
+    "en": "Attack",
+    "zh-CN": "攻击"
+  },
+  "ui.nav.group_output": {
+    "en": "Output",
+    "zh-CN": "产出"
+  },
+  "ui.action.open_tool": {
+    "en": "Open %{tool}",
+    "zh-CN": "打开 %{tool}"
+  },
+  "ui.common.send_to_decoder": {
+    "en": "Send to Decoder",
+    "zh-CN": "发送到 Decoder"
+  },
+  "ui.common.sent_to_decoder": {
+    "en": "Sent to Decoder",
+    "zh-CN": "已发送到 Decoder"
+  },
+  "ui.feedback.row_deleted": {
+    "en": "Deleted row #%{id}",
+    "zh-CN": "已删除 #%{id}"
+  },
+  "ui.common.the_row_could_not_be_restored": {
+    "en": "The row could not be restored",
+    "zh-CN": "无法恢复这一行"
+  },
+  "ui.dialog.bulk.delete_rows": {
+    "en": "Delete %{count} rows?",
+    "zh-CN": "删除 %{count} 行？"
+  },
+  "ui.dialog.bulk.drop_held": {
+    "en": "Drop %{count} held messages?",
+    "zh-CN": "丢弃 %{count} 条拦截消息？"
+  },
+  "ui.dialog.bulk.clear_sockets": {
+    "en": "Clear %{count} WebSocket connections?",
+    "zh-CN": "清空 %{count} 个 WebSocket 连接？"
+  },
+  "ui.dialog.bulk.clear_comparer": {
+    "en": "Clear %{count} Comparer items?",
+    "zh-CN": "清空 Comparer 中的 %{count} 项？"
+  },
+  "ui.common.the_rows_are_removed_from_the_log_on_disk_this_cannot_be_undone": {
+    "en": "The rows are removed from the log on disk. This cannot be undone.",
+    "zh-CN": "这些行会从磁盘日志中删除，无法撤销。"
+  },
+  "ui.common.their_connections_are_closed_this_cannot_be_undone": {
+    "en": "Their connections are closed. This cannot be undone.",
+    "zh-CN": "对应连接会被关闭，无法撤销。"
+  },
+  "ui.common.every_recorded_frame_is_forgotten_this_cannot_be_undone": {
+    "en": "Every recorded frame is forgotten. This cannot be undone.",
+    "zh-CN": "所有已记录的帧都会被清除，无法撤销。"
+  },
+  "ui.common.the_captured_messages_stay_in_their_own_tools_this_cannot_be_undone": {
+    "en": "The captured messages stay in their own tools. This cannot be undone.",
+    "zh-CN": "原始报文仍保留在各自的工具中；此操作无法撤销。"
+  },
+  "ui.common.finding_deleted": {
+    "en": "Finding deleted",
+    "zh-CN": "已删除漏洞"
+  },
+  "ui.common.export_findings_report": {
+    "en": "Export Findings Report",
+    "zh-CN": "导出漏洞报告"
+  },
+  "ui.common.compare_as_left": {
+    "en": "Compare as left",
+    "zh-CN": "作为左侧比较"
+  },
+  "ui.common.compare_as_right": {
+    "en": "Compare as right",
+    "zh-CN": "作为右侧比较"
+  },
+  "ui.common.swap_sides": {
+    "en": "Swap sides",
+    "zh-CN": "交换左右"
+  },
+  "ui.common.comparer_item_removed": {
+    "en": "Comparer item removed",
+    "zh-CN": "已从 Comparer 移除"
+  },
+  "ui.common.left": {
+    "en": "Left",
+    "zh-CN": "左侧"
+  },
+  "ui.common.right": {
+    "en": "Right",
+    "zh-CN": "右侧"
+  },
+  "ui.common.side": {
+    "en": "Side",
+    "zh-CN": "位置"
+  },
+  "ui.common.show_in_folder": {
+    "en": "Show in folder",
+    "zh-CN": "在文件夹中显示"
+  },
+  "ui.common.report_copied_to_the_clipboard_open_a_project_to_save_it_to_disk": {
+    "en": "Report copied to the clipboard. Open a project to save it to disk",
+    "zh-CN": "报告已复制到剪贴板。打开项目后可保存到磁盘"
+  },
+  "ui.common.open_mcp": {
+    "en": "Open MCP",
+    "zh-CN": "打开 MCP"
+  },
+  "ui.mcp.approvals_waiting": {
+    "en": "%{count} agent requests waiting",
+    "zh-CN": "%{count} 个 Agent 请求待确认"
+  },
+  "ui.common.steps": {
+    "en": "Steps",
+    "zh-CN": "步骤"
+  },
+  "ui.common.remove_step": {
+    "en": "Remove step",
+    "zh-CN": "移除此步骤"
+  },
+  "ui.common.clear_steps": {
+    "en": "Clear steps",
+    "zh-CN": "清空步骤"
+  },
+  "ui.common.the_result_of_the_steps_appears_here": {
+    "en": "The result of the steps appears here.",
+    "zh-CN": "转换结果显示在这里。"
+  },
+  "ui.decoder.step_failed": {
+    "en": "Step %{step} (%{name}) failed: %{reason}",
+    "zh-CN": "第 %{step} 步（%{name}）失败：%{reason}"
+  },
+  "ui.common.copy_host": {
+    "en": "Copy host",
+    "zh-CN": "复制主机"
+  },
+  "ui.common.copied_host": {
+    "en": "Copied host",
+    "zh-CN": "已复制主机"
+  },
+  "ui.common.rename_evidence": {
+    "en": "Rename evidence",
+    "zh-CN": "重命名证据"
+  },
+  "ui.common.evidence_renamed": {
+    "en": "Evidence renamed",
+    "zh-CN": "证据已重命名"
+  },
+  "ui.resources.new_instructions": {
+    "en": "New instructions",
+    "zh-CN": "新增操作说明"
+  },
+  "ui.resources.edit_instructions": {
+    "en": "Edit instructions",
+    "zh-CN": "编辑操作说明"
+  },
+  "ui.resources.new_variable": {
+    "en": "New variable",
+    "zh-CN": "新增请求变量"
+  },
+  "ui.resources.edit_variable": {
+    "en": "Edit variable",
+    "zh-CN": "编辑请求变量"
+  },
+  "ui.resources.new_secret": {
+    "en": "New secret",
+    "zh-CN": "新增密码或密钥"
+  },
+  "ui.resources.edit_secret": {
+    "en": "Edit secret",
+    "zh-CN": "编辑密码或密钥"
+  },
+  "ui.resources.secret_value": {
+    "en": "Secret value",
+    "zh-CN": "密码或密钥"
+  },
+  "ui.label.show_in_file_manager": {
+    "en": "Show in file manager",
+    "zh-CN": "在文件管理器中显示"
+  },
+  "ui.label.no_tls_bypass_hosts": {
+    "en": "No hosts bypass TLS decryption",
+    "zh-CN": "没有网站跳过 TLS 解密"
+  },
+  "ui.label.interface": {
+    "en": "Interface",
+    "zh-CN": "界面"
+  },
+  "ui.hint.root_linux_help": {
+    "en": "How to import the root into a Linux browser or system trust store",
+    "zh-CN": "如何将根证书导入 Linux 浏览器或系统信任库"
+  },
+  "ui.dialog.trust_linux": {
+    "en": "Trust the root on Linux",
+    "zh-CN": "在 Linux 上信任根证书"
+  },
+  "ui.hint.root_linux_one": {
+    "en": "Save the root certificate. Choose the trust store used by your browser or HTTP client.",
+    "zh-CN": "保存根证书，并确认浏览器或 HTTP 客户端使用哪个信任库。"
+  },
+  "ui.hint.root_linux_two": {
+    "en": "In Firefox, open Settings → Privacy & Security → Certificates → View Certificates → Authorities, and import it for identifying websites.",
+    "zh-CN": "在 Firefox 的设置 → 隐私与安全中找到证书设置，打开查看证书 → 证书颁发机构，导入根证书并允许它标识网站。"
+  },
+  "ui.hint.root_linux_three": {
+    "en": "For other clients, follow their certificate settings or your distribution's trust-store instructions. Restart the client after importing.",
+    "zh-CN": "其他客户端请使用自身的证书设置，或按 Linux 发行版的信任库说明导入。完成后重启客户端。"
+  },
+  "ui.dashboard.open_repeater": {
+    "en": "Open Repeater",
+    "zh-CN": "打开 Repeater"
+  },
+  "ui.nav.project": {
+    "en": "Project",
+    "zh-CN": "项目"
+  },
+  "ui.documents.saving": {
+    "en": "Saving…",
+    "zh-CN": "正在保存…"
+  },
+  "ui.documents.failed": {
+    "en": "Could not save changes",
+    "zh-CN": "无法保存更改"
+  },
+  "ui.documents.draft": {
+    "en": "Draft",
+    "zh-CN": "草稿"
+  },
+  "ui.documents.add_text": {
+    "en": "Add text",
+    "zh-CN": "添加正文"
+  },
+  "ui.reliability.undo_delete_guide": {
+    "en": "Undo delete guide",
+    "zh-CN": "撤销删除操作说明"
+  },
+  "ui.reliability.undo_delete_variable": {
+    "en": "Undo delete variable",
+    "zh-CN": "撤销删除变量"
+  },
+  "ui.reliability.undo_delete_finding": {
+    "en": "Undo delete finding",
+    "zh-CN": "撤销删除发现"
+  },
+  "ui.reliability.undo_delete_evidence": {
+    "en": "Undo delete evidence",
+    "zh-CN": "撤销删除证据"
+  },
+  "ui.tools.set_all": {
+    "en": "All built-in tools",
+    "zh-CN": "全部内置工具"
+  },
+  "ui.tools.set_review": {
+    "en": "Traffic review",
+    "zh-CN": "流量审阅"
+  },
+  "ui.tools.set_validate": {
+    "en": "Active validation",
+    "zh-CN": "主动验证"
+  },
+  "ui.tools.set_report": {
+    "en": "Finding reports",
+    "zh-CN": "报告整理"
+  },
+  "ui.tools.set_custom": {
+    "en": "Custom tool set",
+    "zh-CN": "自定义工具集"
+  },
+  "ui.projects.select_title": {
+    "en": "Select a project",
+    "zh-CN": "选择一个项目"
+  },
+  "ui.projects.select_detail": {
+    "en": "Open it, or see what it holds.",
+    "zh-CN": "打开它，或查看其中内容。"
+  },
+  "ui.findings.no_match_detail": {
+    "en": "Clear the search and filters to see every finding.",
+    "zh-CN": "清除搜索和筛选即可看到全部问题。"
+  },
+  "ui.documents.view": {
+    "en": "View document",
+    "zh-CN": "查看文档"
+  },
+  "ui.documents.edit": {
+    "en": "Edit document",
+    "zh-CN": "编辑文档"
+  },
+  "ui.scope.all_projects": {
+    "en": "All projects",
+    "zh-CN": "全部项目"
+  },
+  "ui.scope.shared": {
+    "en": "Shared across projects",
+    "zh-CN": "跨项目共享"
+  },
+  "ui.evidence.save_preview": {
+    "en": "Save evidence snapshot",
+    "zh-CN": "保存证据快照"
+  },
+  "ui.evidence.request_response": {
+    "en": "Request and response",
+    "zh-CN": "请求与响应"
+  },
+  "ui.evidence.response_only": {
+    "en": "Response only",
+    "zh-CN": "仅响应"
+  },
+  "ui.evidence.request_only": {
+    "en": "Request or text only",
+    "zh-CN": "仅请求或文本"
+  },
+  "ui.comparer.identical": {
+    "en": "Identical content",
+    "zh-CN": "内容相同"
+  },
+  "ui.comparer.side_a": {
+    "en": "Compare A",
+    "zh-CN": "比较 A"
+  },
+  "ui.comparer.side_b": {
+    "en": "Compare B",
+    "zh-CN": "比较 B"
+  },
+  "ui.comparer.edited": {
+    "en": "Edited · Original source",
+    "zh-CN": "已编辑 · 原来源"
+  },
+  "ui.comparer.edit": {
+    "en": "Edit content",
+    "zh-CN": "编辑内容"
+  },
+  "ui.comparer.done": {
+    "en": "Finish editing",
+    "zh-CN": "结束编辑"
+  },
+  "ui.comparer.paste": {
+    "en": "Paste text",
+    "zh-CN": "粘贴文本"
+  },
+  "ui.comparer.clipboard": {
+    "en": "Clipboard",
+    "zh-CN": "剪贴板"
+  },
+  "ui.comparer.copy_raw": {
+    "en": "Copy raw",
+    "zh-CN": "复制原文"
+  },
+  "ui.evidence.add": {
+    "en": "Add evidence",
+    "zh-CN": "添加证据"
+  },
+  "ui.evidence.code": {
+    "en": "Code",
+    "zh-CN": "代码"
+  },
+  "ui.evidence.lines": {
+    "en": "Lines",
+    "zh-CN": "行号"
+  },
+  "ui.intruder.invalid_extract": {
+    "en": "Invalid extract pattern: %{error}",
+    "zh-CN": "提取规则无效：%{error}"
+  },
+  "ui.audit.already_in_this_finding": {"en":"Already in this finding","zh-CN":"已在此发现中"},
+  "ui.audit.an_out_of_band_canary_fired": {"en":"An out-of-band canary fired","zh-CN":"带外 canary 已触发"},
+  "ui.audit.bearer_token_or_another_authorization_va": {"en":"Bearer token or another Authorization value","zh-CN":"Bearer 令牌或其他 Authorization 值"},
+  "ui.audit.copied_request_and_response": {"en":"Copied request and response","zh-CN":"已复制请求和响应"},
+  "ui.audit.copy_name": {"en":"Copy name","zh-CN":"复制名称"},
+  "ui.audit.enter_a_group_name_of_1_100_characters": {"en":"Enter a group name of 1–100 characters","zh-CN":"请输入 1–100 个字符的分组名"},
+  "ui.audit.enter_an_http_target_before_creating_a_s": {"en":"Enter an HTTP target before creating a session profile","zh-CN":"创建身份会话前请先填写 HTTP 目标"},
+  "ui.audit.enter_an_iso_8601_expiry_or_leave_it_emp": {"en":"Enter an ISO 8601 expiry or leave it empty","zh-CN":"请输入 ISO 8601 过期时间，或留空"},
+  "ui.audit.expiry_iso_8601_or_empty": {"en":"Expiry: ISO 8601 or empty","zh-CN":"过期时间：ISO 8601 或留空"},
+  "ui.audit.find_in_pane": {"en":"Find in pane","zh-CN":"在面板中查找"},
+  "ui.audit.finish_editing_this_field_before_sending": {"en":"Finish editing this field before sending the request","zh-CN":"发送请求前请先完成此字段的编辑"},
+  "ui.audit.mark_at_least_one_insertion_point_with_a": {"en":"Mark at least one insertion point with §…§ and add at least one payload.","zh-CN":"请用 §…§ 标出至少一个插入点，并添加至少一个载荷。"},
+  "ui.audit.next_exchange": {"en":"Next exchange","zh-CN":"下一条交换"},
+  "ui.audit.previous_exchange": {"en":"Previous exchange","zh-CN":"上一条交换"},
+  "ui.audit.resource_ids_are_exhausted": {"en":"Resource IDs are exhausted","zh-CN":"资源编号已用尽"},
+  "ui.audit.save_or_discard_session_profile_changes_": {"en":"Save or discard session profile changes before closing requests","zh-CN":"关闭请求前请先保存或放弃身份会话的修改"},
+  "ui.audit.save_or_discard_session_profile_changes_": {"en":"Save or discard session profile changes before leaving this project","zh-CN":"离开此项目前请先保存或放弃身份会话的修改"},
+  "ui.audit.save_or_discard_session_profile_changes_": {"en":"Save or discard session profile changes first","zh-CN":"请先保存或放弃身份会话的修改"},
+  "ui.audit.search_settings": {"en":"Search Settings","zh-CN":"搜索设置"},
+  "ui.audit.search_hosts": {"en":"Search hosts","zh-CN":"搜索主机"},
+  "ui.audit.session_profile_no_longer_exists": {"en":"Session profile no longer exists","zh-CN":"该身份会话已不存在"},
+  "ui.audit.show_request": {"en":"Show request","zh-CN":"显示请求"},
+  "ui.audit.the_finding_no_longer_exists_its_evidenc": {"en":"The finding no longer exists; its evidence was not restored","zh-CN":"该发现已不存在，证据未恢复"},
+  "ui.audit.this_evidence_is_already_attached": {"en":"This evidence is already attached","zh-CN":"此证据已附加"},
+  "ui.audit.this_finding_already_exists_it_was_not_r": {"en":"This finding already exists; it was not replaced","zh-CN":"该发现已存在，未被替换"},
+  "ui.audit.wrap_lines": {"en":"Wrap lines","zh-CN":"自动换行"},
+  "ui.audit.pending": {"en":"Pending","zh-CN":"待处理"},
+  "ui.audit.binary_response_not_saved": {"en":"This response is binary and Recon does not keep its bytes, so it cannot be saved","zh-CN":"此响应是二进制内容，Recon 不保留其字节，无法保存"},
+  "ui.audit.upstream_proxy_invalid": {"en":"The upstream proxy must be an HTTP proxy such as host:port or http://host:port","zh-CN":"上游代理必须是 HTTP 代理，例如 host:port 或 http://host:port"},
+  "ui.audit.variable_one": {"en":"Variable","zh-CN":"变量"},
+  "ui.audit.secret_one": {"en":"Secret","zh-CN":"密钥"},
+  "ui.dashboard.hosts_count": {"en":"%{count} hosts","zh-CN":"%{count} 个主机"},
+  "ui.dashboard.host_one": {"en":"1 host","zh-CN":"1 个主机"},
+  "ui.audit.finish_evidence_first": {"en":"Add or cancel the evidence you are writing first","zh-CN":"请先添加或取消正在填写的证据"}
+}

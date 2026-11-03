@@ -1,0 +1,11 @@
+#!/bin/sh
+# Fast checks only: the design lint when Rust under src/app changed, the link check when
+# documents or sources moved. Tests and clippy stay manual (see AGENTS.md).
+set -eu
+changed=$(git diff --cached --name-only --diff-filter=ACMRD)
+if printf '%s\n' "$changed" | grep -q '^src/app/.*\.rs$'; then
+    python3 scripts/check_design.py >/dev/null || { python3 scripts/check_design.py; exit 1; }
+fi
+if printf '%s\n' "$changed" | grep -Eq '\.md$|^src/.*\.rs$|^scripts/'; then
+    python3 scripts/check_repository.py >/dev/null || { python3 scripts/check_repository.py; exit 1; }
+fi
