@@ -1,10 +1,12 @@
 # Recon
 
-A native HTTP testing workspace for macOS and Windows, built with Rust and [GPUI Kit](https://gpui-kit.com). Capture traffic, edit and replay requests, keep findings with evidence, and connect an MCP client to the same project.
+A native HTTP testing workspace for macOS 26, built with SwiftUI + AppKit and a Rust core. Capture traffic, edit and replay requests, keep findings with evidence, and connect an MCP client to the same project.
 
 [Download](https://recon.vozen.io) · [Releases](https://github.com/Vozenio/recon/releases) · [Changelog](CHANGELOG.md)
 
 [![Recon](assets/recon-brand.png)](assets/recon-brand.mp4)
+
+The latest macOS release is [Recon 0.4.0](https://github.com/Vozenio/recon/releases/tag/v0.4.0), for macOS 26+ on Apple Silicon. Earlier builds’ saved data is not migrated; use a separate project directory. Windows and Linux remain on older releases. This repository hosts public downloads; current application source is maintained separately.
 
 ## Install on macOS
 
@@ -16,7 +18,7 @@ The app uses an **ad-hoc signature** and is **not notarized**. macOS may block t
 xattr -dr com.apple.quarantine /Applications/Recon.app
 ```
 
-SHA-256 checksums accompany release packages. About → Check for updates downloads and verifies stable releases; save your work before restarting to update. The installation folder must be writable.
+SHA-256 checksums accompany release packages. Check for Updates uses Sparkle to download and verify macOS releases; save your work before restarting to update. The installation folder must be writable.
 
 Windows x64 has an unsigned installer and portable ZIP. Linux x86_64 packaging is experimental; see the release assets for available builds.
 
